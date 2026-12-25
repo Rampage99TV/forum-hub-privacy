@@ -14,10 +14,11 @@ Forum Hub is an app that adds a forum channel to a community on [Root](https://w
 | The images you add | To show them in your posts and replies |
 | Your Root user ID, next to your posts, replies, reactions and followed posts | To show who wrote what and to let you edit or delete your own content |
 | Your emoji reactions | To show and count them |
+| The name, description and image that moderators give to each forum | To show the list of forums |
 | The posts you follow | To notify you of new replies |
 | Your language (English or Italian), saved when you open the app | To write notifications in your language |
 
-Your name, picture, role and online status are read from Root when they are shown, and are not saved by the app. Forum Hub does not ask for your email address, phone number, location or payment details, and has no advertising or tracking.
+Your name, picture, roles, online status and the date you joined the community are read from Root when they are shown, for example in your profile card, and are not saved by the app. Forum Hub does not ask for your email address, phone number, location or payment details, and has no advertising or tracking.
 
 Text you have not sent yet is kept only on your device, so that you don't lose it.
 
@@ -34,7 +35,7 @@ Notifications are delivered through Root and contain the post title and the begi
 ## How long it is kept
 
 - Posts, replies and reactions stay until they are deleted, or for as long as the community uses the app.
-- Deleting a post removes it from the app's database along with its replies, reactions and followers. Deleting a reply removes the reply and its reactions.
+- Deleting a post removes it from the app's database along with its replies, reactions and followers. Deleting a reply removes the reply and its reactions. When a moderator deletes a forum, all its posts are removed in the same way.
 - An image removed or deleted in the forum is no longer shown there. The app cannot erase the image file from Root's storage: this can be requested from Root.
 - Your language setting and user ID stay for as long as the community uses the app.
 - The developer keeps no copy of the data outside Root. Backups, and what remains on Root's servers after the app is removed, are managed by Root.
@@ -71,10 +72,11 @@ Forum Hub è un'app che aggiunge un canale forum a una community di [Root](https
 | Le immagini che aggiungi | Per mostrarle nei post e nelle risposte |
 | Il tuo ID utente di Root, accanto a post, risposte, reazioni e post seguiti | Per mostrare chi ha scritto cosa e permetterti di modificare o eliminare i tuoi contenuti |
 | Le tue reazioni con emoji | Per mostrarle e contarle |
+| Il nome, la descrizione e l'immagine che i moderatori danno a ogni forum | Per mostrare l'elenco dei forum |
 | I post che segui | Per avvisarti delle nuove risposte |
 | La tua lingua (inglese o italiano), salvata quando apri l'app | Per scrivere le notifiche nella tua lingua |
 
-Il nome, l'immagine del profilo, il ruolo e lo stato online vengono letti da Root quando servono e l'app non li salva. Forum Hub non chiede email, numero di telefono, posizione o dati di pagamento, e non contiene pubblicità o tracciamento.
+Il nome, l'immagine del profilo, i ruoli, lo stato online e la data di ingresso nella community vengono letti da Root quando servono, per esempio nella scheda del profilo, e l'app non li salva. Forum Hub non chiede email, numero di telefono, posizione o dati di pagamento, e non contiene pubblicità o tracciamento.
 
 Il testo che non hai ancora inviato resta solo sul tuo dispositivo, per non fartelo perdere.
 
@@ -91,7 +93,7 @@ Le notifiche passano da Root e contengono il titolo del post e l'inizio della ri
 ## Per quanto tempo restano
 
 - Post, risposte e reazioni restano finché non vengono eliminati, o finché la community usa l'app.
-- Eliminare un post lo toglie dal database dell'app insieme a risposte, reazioni e iscrizioni. Eliminare una risposta toglie la risposta e le sue reazioni.
+- Eliminare un post lo toglie dal database dell'app insieme a risposte, reazioni e iscrizioni. Eliminare una risposta toglie la risposta e le sue reazioni. Quando un moderatore elimina un forum, tutti i suoi post vengono tolti allo stesso modo.
 - Un'immagine tolta o eliminata dal forum non viene più mostrata. L'app non può cancellare il file dell'immagine dai server di Root: si può chiedere a Root.
 - La lingua e l'ID utente restano finché la community usa l'app.
 - Lo sviluppatore non conserva copie dei dati fuori da Root. I backup, e ciò che resta sui server di Root dopo la rimozione dell'app, sono gestiti da Root.
