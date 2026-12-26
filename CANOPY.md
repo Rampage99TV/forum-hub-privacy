@@ -37,6 +37,7 @@ Each community chooses which features to turn on. Activity counts and the log ar
 | The text of deleted and edited messages, only if the community turns this option on | For moderation, in the log |
 | Announcements, settings and permissions written by the staff | To run the app |
 | When you joined, when you wrote your first message, which member welcomes you as a guide, when you were last active (a message, a reaction, time in voice or a visit to the panel), and which of the Gardener's notices and introductions were about you, with whether you then wrote or came back | So that the community can welcome newcomers, call back who disappeared and see if it helps |
+| The sounds the staff adds to the soundboard, without who added them | So that members can play them |
 | Whether you offered to welcome newcomers, and whether you want to be called back | To respect your choice |
 | Your language, saved when you open the app | To write notifications in your language |
 
@@ -61,6 +62,7 @@ If the staff adds radio stations or YouTube videos, your device connects to that
 - Your personal notes can be opened in the app only by you, and by the members you share them with. The staff can't open them.
 - Whoever has a document open can see who else has it open and where their cursor is. This is kept only in memory and is not saved.
 - The people allowed to use the Gardener can see who joined and hasn't written yet, who used to be active and disappeared, when they were last active, and what the app did about it. A newcomer and their guide each see who the other is. The app can also introduce newcomers in the main chat.
+- When you play a sound, whoever is in the same voice channel with Canopy open sees that it was you. Which sounds you play is not saved.
 - Games for two can be seen only by the two who play. Linked accounts can be seen only by the staff.
 - Your tickets can be seen only by you and by the staff who handle tickets.
 - Root can access the data to run and protect its service.
@@ -76,6 +78,7 @@ Notifications are delivered through Root.
 - Daily activity and the results of the daily games are deleted after 100 days. Only your best score in 2048 stays.
 - What the Gardener did is deleted after 400 days.
 - A document keeps up to 30 earlier versions. They are deleted together with the document and its comments.
+- When the staff removes a sound it disappears from the app, but the file stays in Root's storage, because apps can't delete files there.
 - Everything else stays for as long as the community uses the app, also if you leave it. You can remove your birthday at any time. The staff can remove warnings, giveaways and announcements.
 - The developer keeps no copy of the data outside Root. Backups, and what remains on Root's servers after the app is removed, are managed by Root.
 
@@ -135,6 +138,7 @@ Ogni community sceglie quali funzioni attivare. I conteggi dell'attività e il r
 | Il testo dei messaggi cancellati e modificati, solo se la community attiva questa opzione | Per la moderazione, nel registro |
 | Annunci, impostazioni e permessi scritti dallo staff | Per far funzionare l'app |
 | Quando sei entrato, quando hai scritto il primo messaggio, quale membro ti fa da guida, quando sei stato attivo l'ultima volta (un messaggio, una reazione, tempo in vocale o una visita al pannello) e quali avvisi e presentazioni del Giardiniere ti riguardano, con l'indicazione se poi hai scritto o sei tornato | Perché la community possa accogliere chi arriva, richiamare chi è sparito e vedere se serve |
+| I suoni che lo staff aggiunge alla soundboard, senza chi li ha aggiunti | Perché i membri possano usarli |
 | Se ti sei offerto di accogliere chi arriva, e se vuoi essere richiamato | Per rispettare la tua scelta |
 | La tua lingua, salvata quando apri l'app | Per scrivere le notifiche nella tua lingua |
 
@@ -159,6 +163,7 @@ Se lo staff aggiunge radio o video di YouTube, il tuo dispositivo si collega a q
 - Le tue note personali, nell'app, le apri solo tu, insieme ai membri con cui le condividi. Lo staff non può aprirle.
 - Chi ha un documento aperto vede chi altro lo ha aperto e dove si trova il suo cursore. Resta solo in memoria e non viene salvato.
 - Chi ha il permesso di usare il Giardiniere vede chi è entrato e non ha ancora scritto, chi era attivo ed è sparito, quando è stato attivo l'ultima volta e che cosa ha fatto l'app. Chi arriva e la sua guida vedono ciascuno chi è l'altro. L'app può anche presentare chi arriva nella chat principale.
+- Quando usi un suono, chi è nello stesso canale vocale con Canopy aperta vede che sei stato tu. Quali suoni usi non viene salvato.
 - Le sfide a due le vedono solo i due che giocano. Gli account collegati li vede solo lo staff.
 - I tuoi ticket li vedi solo tu e lo staff che gestisce i ticket.
 - Root può accedere ai dati per far funzionare e proteggere il suo servizio.
@@ -174,6 +179,7 @@ Le notifiche passano da Root.
 - L'attività di ogni giorno e i risultati dei giochi del giorno vengono eliminati dopo 100 giorni. Resta solo il tuo record a 2048.
 - Ciò che ha fatto il Giardiniere viene eliminato dopo 400 giorni.
 - Di un documento restano al massimo 30 versioni precedenti. Vengono eliminate insieme al documento e ai suoi commenti.
+- Quando lo staff toglie un suono, sparisce dall'app, ma il file resta nello spazio di Root, perché le app non possono eliminare i file da lì.
 - Tutto il resto rimane finché la community usa l'app, anche se la lasci. Puoi togliere il compleanno in qualsiasi momento. Lo staff può togliere avvisi, giveaway e annunci.
 - Lo sviluppatore non conserva copie dei dati fuori da Root. I backup, e ciò che resta sui server di Root dopo la rimozione dell'app, sono gestiti da Root.
 
