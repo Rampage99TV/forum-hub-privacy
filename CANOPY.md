@@ -38,6 +38,9 @@ Each community chooses which features to turn on. Activity counts and the log ar
 | Announcements, settings and permissions written by the staff | To run the app |
 | When you joined, when you wrote your first message, which member welcomes you as a guide, when you were last active (a message, a reaction, time in voice or a visit to the panel), and which of the Gardener's notices and introductions were about you, with whether you then wrote or came back | So that the community can welcome newcomers, call back who disappeared and see if it helps |
 | The sounds the staff adds to the soundboard, with who added them | So that members can play them |
+| The groups you create or join to play or do something together, with their title, note and time | So that members can find company |
+| How many times a day each ready-made answer was given, without who asked | So that the staff can see which answers help |
+| The panel as the staff arranged it, with its texts, pictures and pages, its earlier versions and who made them | To show it to members and go back to an earlier version |
 | Whether you offered to welcome newcomers, and whether you want to be called back | To respect your choice |
 | Your language, saved when you open the app | To write notifications in your language |
 
@@ -63,6 +66,8 @@ If the staff adds radio stations or YouTube videos, your device connects to that
 - Whoever has a document open can see who else has it open and where their cursor is. This is kept only in memory and is not saved.
 - The people allowed to use the Gardener can see who joined and hasn't written yet, who used to be active and disappeared, when they were last active, and what the app did about it. A newcomer and their guide each see who the other is. The app can also introduce newcomers in the main chat.
 - When you play a sound, whoever is in the same voice channel with Canopy open sees that it was you. Which sounds you play is not saved.
+- Members can see who is in each group. When a group is created or starts, the app can write it in a channel, with the names of who is in it, and open a voice channel.
+- The staff can choose which roles see a page or a part of the panel. Whoever is allowed to arrange the panel sees all of it, also what isn't published yet.
 - Games for two can be seen only by the two who play. Linked accounts can be seen only by the staff.
 - Your tickets can be seen only by you and by the staff who handle tickets.
 - Root can access the data to run and protect its service.
@@ -79,6 +84,8 @@ Notifications are delivered through Root.
 - What the Gardener did is deleted after 400 days.
 - A document keeps up to 30 earlier versions. They are deleted together with the document and its comments.
 - When the staff removes a sound it disappears from the app, but the file stays in Root's storage, because apps can't delete files there.
+- Groups are deleted about two hours after they start, or about three hours after they were created if they never fill up. How often each answer was given is deleted after 100 days.
+- The last 15 published versions of the panel are kept. Pictures added to it stay in Root's storage, also after they are removed from the panel.
 - Everything else stays for as long as the community uses the app, also if you leave it. You can remove your birthday at any time. The staff can remove warnings, giveaways and announcements.
 - The developer keeps no copy of the data outside Root. Backups, and what remains on Root's servers after the app is removed, are managed by Root.
 
@@ -139,6 +146,9 @@ Ogni community sceglie quali funzioni attivare. I conteggi dell'attività e il r
 | Annunci, impostazioni e permessi scritti dallo staff | Per far funzionare l'app |
 | Quando sei entrato, quando hai scritto il primo messaggio, quale membro ti fa da guida, quando sei stato attivo l'ultima volta (un messaggio, una reazione, tempo in vocale o una visita al pannello) e quali avvisi e presentazioni del Giardiniere ti riguardano, con l'indicazione se poi hai scritto o sei tornato | Perché la community possa accogliere chi arriva, richiamare chi è sparito e vedere se serve |
 | I suoni che lo staff aggiunge alla soundboard, con chi li ha aggiunti | Perché i membri possano usarli |
+| I gruppi che crei o a cui ti unisci per giocare o fare qualcosa insieme, con titolo, nota e orario | Perché i membri possano trovare compagnia |
+| Quante volte al giorno viene data ogni risposta pronta, senza chi ha chiesto | Perché lo staff veda quali risposte servono |
+| Il pannello come lo ha sistemato lo staff, con testi, immagini e pagine, le versioni precedenti e chi le ha fatte | Per mostrarlo ai membri e tornare a una versione precedente |
 | Se ti sei offerto di accogliere chi arriva, e se vuoi essere richiamato | Per rispettare la tua scelta |
 | La tua lingua, salvata quando apri l'app | Per scrivere le notifiche nella tua lingua |
 
@@ -164,6 +174,8 @@ Se lo staff aggiunge radio o video di YouTube, il tuo dispositivo si collega a q
 - Chi ha un documento aperto vede chi altro lo ha aperto e dove si trova il suo cursore. Resta solo in memoria e non viene salvato.
 - Chi ha il permesso di usare il Giardiniere vede chi è entrato e non ha ancora scritto, chi era attivo ed è sparito, quando è stato attivo l'ultima volta e che cosa ha fatto l'app. Chi arriva e la sua guida vedono ciascuno chi è l'altro. L'app può anche presentare chi arriva nella chat principale.
 - Quando usi un suono, chi è nello stesso canale vocale con Canopy aperta vede che sei stato tu. Quali suoni usi non viene salvato.
+- I membri vedono chi c'è in ogni gruppo. Quando un gruppo nasce o comincia, l'app può scriverlo in un canale, con i nomi di chi ne fa parte, e aprire un canale vocale.
+- Lo staff può scegliere quali ruoli vedono una pagina o una parte del pannello. Chi ha il permesso di sistemare il pannello lo vede tutto, anche ciò che non è ancora pubblicato.
 - Le sfide a due le vedono solo i due che giocano. Gli account collegati li vede solo lo staff.
 - I tuoi ticket li vedi solo tu e lo staff che gestisce i ticket.
 - Root può accedere ai dati per far funzionare e proteggere il suo servizio.
@@ -180,6 +192,8 @@ Le notifiche passano da Root.
 - Ciò che ha fatto il Giardiniere viene eliminato dopo 400 giorni.
 - Di un documento restano al massimo 30 versioni precedenti. Vengono eliminate insieme al documento e ai suoi commenti.
 - Quando lo staff toglie un suono, sparisce dall'app, ma il file resta nello spazio di Root, perché le app non possono eliminare i file da lì.
+- I gruppi vengono eliminati circa due ore dopo l'inizio, o circa tre ore dopo la creazione se non si riempiono. Quante volte è stata data ogni risposta viene eliminato dopo 100 giorni.
+- Del pannello restano le ultime 15 versioni pubblicate. Le immagini aggiunte restano nello spazio di Root anche dopo essere state tolte dal pannello.
 - Tutto il resto rimane finché la community usa l'app, anche se la lasci. Puoi togliere il compleanno in qualsiasi momento. Lo staff può togliere avvisi, giveaway e annunci.
 - Lo sviluppatore non conserva copie dei dati fuori da Root. I backup, e ciò che resta sui server di Root dopo la rimozione dell'app, sono gestiti da Root.
 
