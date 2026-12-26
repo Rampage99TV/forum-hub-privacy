@@ -84,7 +84,7 @@ Your name, picture and roles are read from Root when they are shown. Canopy does
 
 The data is stored on Root's servers, where the app runs. Canopy does not sell it and does not use it for advertising or to train AI models. If a community adds an RSS or Atom feed, the app downloads it from that website without sending any member data.
 
-If the staff adds radio stations or YouTube videos, your device connects to that website only when you start one, and the website can see your IP address and what is described in its own policy. YouTube videos use the player that YouTube calls "privacy-enhanced". Links in cards and partner communities open other websites. The sounds of the wood are made on your device.
+If the staff adds radio stations or YouTube videos, they open outside the app, and only when you choose to: then the website can see your IP address and what is described in its own policy. Links in cards and partner communities open other websites. The sounds of the wood are made on your device.
 
 - Members of the community can see levels, rankings, giveaway winners, the card of each member with badges, team and links, the forest, tournaments, announcements, who is going to an event, suggestions with their author, the most active members in the weekly summary, and what the app writes in the channels.
 - The community's owner, the managers and the people they choose can see tickets, warnings, restrictions and the log, each according to their permissions. If a log channel is set, whoever can open that channel can read the log there.
@@ -111,7 +111,7 @@ If the staff adds radio stations or YouTube videos, your device connects to that
 - The hours you mark to find a common time can be seen by all the members.
 - Every member can read the messages saved to the library. The staff chooses the channels they can come from, and who can save them. If one of your messages is there, you can remove it.
 - Every member can see your skills, the shared fund, who is in a session with the shared timer and the five members with the most minutes in the week. Your reading choices are shown to nobody.
-- When you watch a video together, whoever is on that page sees that you are there, which videos you add and your reactions. This is only in memory and is not saved. The video comes from YouTube, as described above.
+- When you watch a video together, whoever is on that page sees that you are there, which videos you add and your reactions. This is only in memory and is not saved. Clips that members upload stay in Root's storage, also after the room closes. YouTube videos open outside the app, as described above.
 - In predictions the panel shows how many people chose each answer and how many coins, not who. Who finished a treasure hunt, and who takes part in a challenge with their days done, can be seen by all the members.
 - In a gift exchange everyone sees who takes part. Your wish can be read in the app only by who gives you the gift, and the gift and the thank-you only by the two of you. Who gave to whom is shown to all who can open the page once the exchange ends, and to nobody before.
 - Until a time capsule opens, the app shows what you wrote only to you: not even the staff can read it there. After that all the members can read it, with your name.
@@ -249,7 +249,7 @@ Nome, immagine del profilo e ruoli vengono letti da Root quando servono. Canopy 
 
 I dati si trovano sui server di Root, dove l'app viene eseguita. Canopy non li vende e non li usa per pubblicità o per addestrare modelli di IA. Se una community aggiunge un feed RSS o Atom, l'app lo scarica da quel sito senza inviare dati dei membri.
 
-Se lo staff aggiunge radio o video di YouTube, il tuo dispositivo si collega a quel sito solo quando ne avvii uno, e il sito può vedere il tuo indirizzo IP e quanto descritto nella sua informativa. I video di YouTube usano il lettore che YouTube chiama "con privacy avanzata". I link nelle schede e quelli delle community amiche aprono altri siti. I suoni del bosco vengono creati sul tuo dispositivo.
+Se lo staff aggiunge radio o video di YouTube, si aprono fuori dall'app, e solo quando lo scegli tu: a quel punto il sito può vedere il tuo indirizzo IP e quanto descritto nella sua informativa. I link nelle schede e quelli delle community amiche aprono altri siti. I suoni del bosco vengono creati sul tuo dispositivo.
 
 - I membri della community vedono livelli, classifiche, vincitori dei giveaway, la scheda di ogni membro con medaglie, squadra e link, la foresta, i tornei, annunci, chi partecipa a un evento, i suggerimenti con il loro autore, i membri più attivi nel riepilogo settimanale, e ciò che l'app scrive nei canali.
 - L'owner della community, i gestori e le persone scelte da loro vedono ticket, avvisi, restrizioni e registro, ognuno secondo i propri permessi. Se è impostato un canale del registro, chi può aprirlo legge lì il registro.
@@ -276,7 +276,7 @@ Se lo staff aggiunge radio o video di YouTube, il tuo dispositivo si collega a q
 - Le ore che segni per trovare un momento comune le vedono tutti i membri.
 - I messaggi salvati nella raccolta li leggono tutti i membri. Lo staff sceglie da quali canali possono arrivare e chi può salvarli. Se c'è un tuo messaggio, puoi toglierlo.
 - Le tue capacità, la cassa comune, chi è in una sessione con il timer comune e i cinque membri con più minuti nella settimana li vedono tutti i membri. Le tue scelte di lettura non le vede nessuno.
-- Quando guardate un video insieme, chi è su quella pagina vede che ci sei, quali video aggiungi e le tue reazioni. Tutto questo è solo in memoria e non viene salvato. Il video arriva da YouTube, come descritto sopra.
+- Quando guardate un video insieme, chi è su quella pagina vede che ci sei, quali video aggiungi e le tue reazioni. Tutto questo è solo in memoria e non viene salvato. Le clip caricate dai membri restano nello spazio di Root, anche dopo la chiusura della stanza. I video di YouTube si aprono fuori dall'app, come descritto sopra.
 - Nei pronostici il pannello mostra quante persone hanno scelto ogni risposta e quante monete, non chi. Chi ha finito una caccia al tesoro, e chi partecipa a una sfida con i giorni fatti, lo vedono tutti i membri.
 - In uno scambio di regali tutti vedono chi partecipa. Il tuo desiderio nell'app lo legge solo chi ti fa il regalo, e il regalo e il grazie solo voi due. Chi ha fatto il regalo a chi si mostra a chi può aprire la pagina quando lo scambio finisce, e prima a nessuno.
 - Finché una capsula del tempo non si apre, l'app mostra quello che hai scritto solo a te: lì non può leggerlo nemmeno lo staff. Dopo lo leggono tutti i membri, con il tuo nome.
