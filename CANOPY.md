@@ -17,6 +17,9 @@ Each community chooses which features to turn on. Activity counts and the log ar
 | Your coins, items, daily bonus and work shift | For the community's economy and shop |
 | Your birthday, day and month only, if you add it | To wish you a happy birthday |
 | The tickets you open and their messages | So that the staff can answer you |
+| Your purchases in the community's shop | To count limited items and let the staff approve them |
+| The reports and appeals you send, who they are about and the staff's answer | So that the staff can review them |
+| Anonymous confessions, without who wrote them | To let the staff approve them and to post them |
 | The giveaways you join | To draw the winners |
 | The events you sign up for | To show who is going and remind you |
 | Your votes in polls and on suggestions, and the suggestions you write | To count the votes and show the ideas |
@@ -29,6 +32,8 @@ Each community chooses which features to turn on. Activity counts and the log ar
 | Announcements, settings and permissions written by the staff | To run the app |
 | Your language, saved when you open the app | To write notifications in your language |
 
+If the community turns on the protection from suspicious joins, the app looks at the age of a new account, whether its name matches one of the staff, and how many people joined in a few minutes. It can alert the staff or stop the account from writing until the staff decides.
+
 The app reads the messages in the channels it can access to count activity, answer commands, apply filters and run automations. It does not save their text, except in the cases above. When a community turns on the option for deleted and edited messages, recent messages are also kept in memory while the app runs. If the starboard is on, messages with many reactions are posted again in a channel of the community.
 
 Your name, picture and roles are read from Root when they are shown. Canopy does not ask for your email address, phone number, location or payment details, and has no advertising or tracking. Coins have no real value and can't be bought.
@@ -40,6 +45,8 @@ The data is stored on Root's servers, where the app runs. Canopy does not sell i
 - Members of the community can see levels, rankings, giveaway winners, announcements, who is going to an event, suggestions with their author, the most active members in the weekly summary, and what the app writes in the channels.
 - The community's owner, the managers and the people they choose can see tickets, warnings, restrictions and the log, each according to their permissions. If a log channel is set, whoever can open that channel can read the log there.
 - In polls and suggestions the panel shows only how many votes there are, not who voted.
+- Your reports and appeals can be seen by you and by the staff who review them. A reported member is not told who reported them, and does not see the report in the app even if they are part of that staff. If the staff chose a channel for these notices, whoever can open it sees who was reported and the text.
+- Nobody can find out from the app who wrote a confession: your ID is not saved with it. It is only kept in memory for a short time, without the text, to limit how often you can send one.
 - Your tickets can be seen only by you and by the staff who handle tickets.
 - Root can access the data to run and protect its service.
 - If the community has turned on developer logs, the developer can see technical error messages from the app. They are used only to fix problems, and may include a user ID or part of the content that caused the error.
@@ -49,6 +56,8 @@ Notifications are delivered through Root.
 ## How long it is kept
 
 - Entries in the log are deleted after 90 days. Copies already written in a log channel stay until someone deletes them.
+- Confessions are deleted from the app once they are posted or refused. The message in the channel stays until someone deletes it. Reports and appeals are deleted about 100 days after they were sent, once they have been answered.
+- Settings backups are made at most once a day and the last 10 automatic and 10 manual ones are kept. They hold the settings and permissions, not what members wrote.
 - Daily activity and the results of the daily games are deleted after 100 days. Only your best score in 2048 stays.
 - Everything else stays for as long as the community uses the app, also if you leave it. You can remove your birthday at any time. The staff can remove warnings, giveaways and announcements.
 - The developer keeps no copy of the data outside Root. Backups, and what remains on Root's servers after the app is removed, are managed by Root.
@@ -88,6 +97,9 @@ Ogni community sceglie quali funzioni attivare. I conteggi dell'attività e il r
 | Monete, oggetti, bonus giornaliero e turno di lavoro | Per l'economia e il negozio della community |
 | Il tuo compleanno, solo giorno e mese, se lo aggiungi | Per farti gli auguri |
 | I ticket che apri e i loro messaggi | Perché lo staff possa risponderti |
+| I tuoi acquisti nel negozio della community | Per contare gli oggetti limitati e farli approvare dallo staff |
+| Le segnalazioni e i ricorsi che invii, chi riguardano e la risposta dello staff | Perché lo staff possa valutarli |
+| Le confessioni anonime, senza chi le ha scritte | Per farle approvare dallo staff e pubblicarle |
 | I giveaway a cui partecipi | Per estrarre i vincitori |
 | Gli eventi a cui ti iscrivi | Per mostrare chi partecipa e ricordartelo |
 | I tuoi voti nei sondaggi e ai suggerimenti, e i suggerimenti che scrivi | Per contare i voti e mostrare le idee |
@@ -100,6 +112,8 @@ Ogni community sceglie quali funzioni attivare. I conteggi dell'attività e il r
 | Annunci, impostazioni e permessi scritti dallo staff | Per far funzionare l'app |
 | La tua lingua, salvata quando apri l'app | Per scrivere le notifiche nella tua lingua |
 
+Se la community attiva la protezione dagli ingressi sospetti, l'app guarda da quanto esiste un nuovo account, se il nome coincide con quello di qualcuno dello staff e quante persone sono entrate in pochi minuti. Può avvisare lo staff o impedire all'account di scrivere finché lo staff non decide.
+
 L'app legge i messaggi dei canali a cui ha accesso per contare l'attività, rispondere ai comandi, applicare i filtri ed eseguire le automazioni. Non ne salva il testo, tranne nei casi indicati sopra. Se la community attiva l'opzione per i messaggi cancellati e modificati, i messaggi recenti restano anche in memoria mentre l'app è in funzione. Se la raccolta dei migliori messaggi è attiva, quelli con molte reazioni vengono ripubblicati in un canale della community.
 
 Nome, immagine del profilo e ruoli vengono letti da Root quando servono. Canopy non chiede email, numero di telefono, posizione o dati di pagamento, e non contiene pubblicità o tracciamento. Le monete non hanno valore reale e non si possono comprare.
@@ -111,6 +125,8 @@ I dati si trovano sui server di Root, dove l'app viene eseguita. Canopy non li v
 - I membri della community vedono livelli, classifiche, vincitori dei giveaway, annunci, chi partecipa a un evento, i suggerimenti con il loro autore, i membri più attivi nel riepilogo settimanale, e ciò che l'app scrive nei canali.
 - L'owner della community, i gestori e le persone scelte da loro vedono ticket, avvisi, restrizioni e registro, ognuno secondo i propri permessi. Se è impostato un canale del registro, chi può aprirlo legge lì il registro.
 - Di sondaggi e suggerimenti il pannello mostra solo quanti voti ci sono, non chi ha votato.
+- Le tue segnalazioni e i tuoi ricorsi li vedi tu e lo staff che li valuta. A chi viene segnalato non viene detto da chi, e nell'app non vede la segnalazione nemmeno se fa parte di quello staff. Se lo staff ha scelto un canale per questi avvisi, chi può aprirlo vede chi è stato segnalato e il testo.
+- Dall'app nessuno può scoprire chi ha scritto una confessione: il tuo ID non viene salvato insieme al testo. Resta solo in memoria per poco tempo, senza il testo, per limitare quante ne puoi inviare.
 - I tuoi ticket li vedi solo tu e lo staff che gestisce i ticket.
 - Root può accedere ai dati per far funzionare e proteggere il suo servizio.
 - Se la community ha attivato i log per gli sviluppatori, lo sviluppatore può vedere i messaggi di errore tecnici dell'app. Servono solo a risolvere i problemi e possono contenere un ID utente o parte del contenuto che ha causato l'errore.
@@ -120,6 +136,8 @@ Le notifiche passano da Root.
 ## Per quanto tempo restano
 
 - Le voci del registro vengono eliminate dopo 90 giorni. Le copie già scritte in un canale del registro restano finché qualcuno non le elimina.
+- Le confessioni vengono eliminate dall'app quando sono pubblicate o rifiutate. Il messaggio nel canale resta finché qualcuno non lo elimina. Segnalazioni e ricorsi vengono eliminati circa 100 giorni dopo l'invio, se hanno avuto risposta.
+- I backup delle impostazioni sono al massimo uno al giorno e restano gli ultimi 10 automatici e 10 manuali. Contengono impostazioni e permessi, non ciò che i membri hanno scritto.
 - L'attività di ogni giorno e i risultati dei giochi del giorno vengono eliminati dopo 100 giorni. Resta solo il tuo record a 2048.
 - Tutto il resto rimane finché la community usa l'app, anche se la lasci. Puoi togliere il compleanno in qualsiasi momento. Lo staff può togliere avvisi, giveaway e annunci.
 - Lo sviluppatore non conserva copie dei dati fuori da Root. I backup, e ciò che resta sui server di Root dopo la rimozione dell'app, sono gestiti da Root.
