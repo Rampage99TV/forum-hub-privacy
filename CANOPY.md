@@ -48,6 +48,11 @@ Each community chooses which features to turn on. Activity counts and the log ar
 | Your strike of the day against the boss of the week, and your minutes in voice of each day | To run the boss of the week and give its prize |
 | The quizzes that the staff writes, and who wrote them | To play them live |
 | The drawings that you choose to add to the gallery, with the word, your name and who likes them | To show them in the community's gallery |
+| What you enter in a contest, with your text or picture, and your votes | To run the contest and show who won |
+| Which gifts for the community's milestones and which steps of the season path you collected | To give each prize once |
+| Your applications to help the community, with your answers, the staff's votes and comments about them, and the decision | So that the staff can choose who helps |
+| The thanks you give and receive, with the reason | To show them to the community |
+| For who is on the staff: weekly shifts, notes for the others, and until when you're on a break | To share the work out |
 | The kinds of notifications you turned off, your quiet hours and your time zone | To send you only what you want, when you want it |
 | Notifications that arrive during your quiet hours, until these end | To deliver them afterwards |
 | Whether you offered to welcome newcomers, and whether you want to be called back | To respect your choice |
@@ -82,6 +87,9 @@ If the staff adds radio stations or YouTube videos, your device connects to that
 - If the community uses trading cards, your name, picture, level, number of messages and minutes in voice are on a card that other members can find. You can opt out on the page "Cards" or "For you", and your card disappears from every album. Of your album, the others can see only what you have more than once.
 - In a live quiz everyone sees the best scores. Your answers aren't saved: they are forgotten when the quiz closes.
 - The rooms of the party games, with their chat, clues, votes and drawings, are only in memory: nothing is saved, and they are forgotten when the room closes, except the drawings you add to the gallery. You and the staff can remove those at any time.
+- Until a contest ends, the app shows neither members nor staff who made each entry. After that everyone can see the authors. Who voted for what is never shown.
+- Your application can be read by you and by the staff who review applications. You see the decision and the note written for you, not the votes and comments of the staff.
+- Everyone can read the thanks, with who gave them and why. Shifts, notes and breaks can be seen by the staff, who can also see how many tickets, reports and moderation actions each of them handled in the last two weeks. If one person does most of them, whoever manages the settings gets a notice.
 - Games for two can be seen only by the two who play. Linked accounts can be seen only by the staff.
 - Your tickets can be seen only by you and by the staff who handle tickets.
 - Root can access the data to run and protect its service.
@@ -101,6 +109,8 @@ Notifications are delivered through Root.
 - Groups are deleted about two hours after they start, or about three hours after they were created if they never fill up. How often each answer was given is deleted after 100 days.
 - The last 15 published versions of the panel are kept. Pictures added to it stay in Root's storage, also after they are removed from the panel.
 - Swap offers are deleted after three days, and strikes against a boss after 30.
+- Applications are deleted a year after they were closed, and thanks after 400 days. You can delete a thanks you gave or received. Staff notes are deleted 30 days after they are marked as done.
+- The steps of the season path are forgotten when the season ends. Contests stay until the staff deletes them, and you can withdraw your entry while the contest is open. Pictures stay in Root's storage, also after that.
 - A reminder is deleted once it has been sent, unless it repeats. You can delete it at any time. A timed role is deleted from the list when it ends, and the confirmations of an announcement are deleted with it.
 - Everything else stays for as long as the community uses the app, also if you leave it. You can remove your birthday at any time. The staff can remove warnings, giveaways and announcements.
 - The developer keeps no copy of the data outside Root. Backups, and what remains on Root's servers after the app is removed, are managed by Root.
@@ -172,6 +182,11 @@ Ogni community sceglie quali funzioni attivare. I conteggi dell'attività e il r
 | Il tuo colpo del giorno al boss della settimana, e i tuoi minuti in vocale di ogni giorno | Per far funzionare il boss della settimana e dare il premio |
 | I quiz che scrive lo staff, e chi li ha scritti | Per giocarli dal vivo |
 | I disegni che scegli di mettere nella galleria, con la parola, il tuo nome e a chi piacciono | Per mostrarli nella galleria della community |
+| Quello con cui partecipi a un concorso, con il testo o l'immagine, e i tuoi voti | Per svolgere il concorso e mostrare chi ha vinto |
+| Quali regali per i traguardi della community e quali passi del percorso di stagione hai ritirato | Per dare ogni premio una volta sola |
+| Le tue candidature per dare una mano, con le risposte, i voti e i commenti dello staff e la decisione | Perché lo staff possa scegliere chi aiuta |
+| I grazie che dai e che ricevi, con il motivo | Per mostrarli alla community |
+| Per chi è nello staff: turni della settimana, note per gli altri e fino a quando sei in pausa | Per dividersi il lavoro |
 | I tipi di notifica che hai spento, le tue ore di silenzio e il tuo fuso orario | Per mandarti solo quello che vuoi, quando vuoi |
 | Le notifiche che arrivano nelle ore di silenzio, finché non finiscono | Per consegnartele dopo |
 | Se ti sei offerto di accogliere chi arriva, e se vuoi essere richiamato | Per rispettare la tua scelta |
@@ -206,6 +221,9 @@ Se lo staff aggiunge radio o video di YouTube, il tuo dispositivo si collega a q
 - Se la community usa le carte da collezione, il tuo nome, la tua immagine, il livello, il numero di messaggi e i minuti in vocale sono su una carta che gli altri membri possono trovare. Puoi toglierti dalla pagina "Carte" o "Per te", e la tua carta sparisce da tutti gli album. Del tuo album gli altri vedono solo quello che hai più di una volta.
 - In un quiz dal vivo tutti vedono i punteggi migliori. Le tue risposte non vengono salvate: si perdono quando il quiz si chiude.
 - Le stanze dei giochi di gruppo, con chat, indizi, voti e disegni, stanno solo in memoria: non viene salvato nulla e si perdono quando la stanza si chiude, tranne i disegni che metti nella galleria. Quelli potete toglierli in ogni momento tu e lo staff.
+- Finché un concorso non finisce, l'app non mostra di chi è ogni opera, né ai membri né allo staff. Dopo, gli autori li vedono tutti. Chi ha votato che cosa non si vede mai.
+- La tua candidatura la leggono solo tu e lo staff che valuta le candidature. Tu vedi la decisione e la nota scritta per te, non i voti e i commenti dello staff.
+- I grazie li leggono tutti, con chi li ha dati e perché. Turni, note e pause li vede lo staff, che vede anche di quanti ticket, segnalazioni e azioni di moderazione si è occupato ognuno nelle ultime due settimane. Se una persona ne fa la maggior parte, chi gestisce le impostazioni riceve un avviso.
 - Le sfide a due le vedono solo i due che giocano. Gli account collegati li vede solo lo staff.
 - I tuoi ticket li vedi solo tu e lo staff che gestisce i ticket.
 - Root può accedere ai dati per far funzionare e proteggere il suo servizio.
@@ -225,6 +243,8 @@ Le notifiche passano da Root.
 - I gruppi vengono eliminati circa due ore dopo l'inizio, o circa tre ore dopo la creazione se non si riempiono. Quante volte è stata data ogni risposta viene eliminato dopo 100 giorni.
 - Del pannello restano le ultime 15 versioni pubblicate. Le immagini aggiunte restano nello spazio di Root anche dopo essere state tolte dal pannello.
 - Le proposte di scambio vengono eliminate dopo tre giorni, e i colpi a un boss dopo 30.
+- Le candidature vengono eliminate un anno dopo la chiusura, i grazie dopo 400 giorni. Puoi eliminare un grazie che hai dato o ricevuto. Le note dello staff si eliminano 30 giorni dopo essere state segnate come fatte.
+- I passi del percorso si dimenticano quando finisce la stagione. I concorsi restano finché lo staff non li elimina, e puoi ritirarti finché il concorso è aperto. Le immagini restano nello spazio di Root, anche dopo.
 - Un promemoria viene eliminato dopo l'invio, a meno che non si ripeta. Puoi eliminarlo in qualsiasi momento. Un ruolo a tempo sparisce dall'elenco quando finisce, e le conferme di lettura vengono eliminate insieme all'annuncio.
 - Tutto il resto rimane finché la community usa l'app, anche se la lasci. Puoi togliere il compleanno in qualsiasi momento. Lo staff può togliere avvisi, giveaway e annunci.
 - Lo sviluppatore non conserva copie dei dati fuori da Root. I backup, e ciò che resta sui server di Root dopo la rimozione dell'app, sono gestiti da Root.
