@@ -29,7 +29,7 @@ Each community chooses which features to turn on. Activity counts and the log ar
 | The tournaments and the games for two you play, with their moves and results | To run them and show the winners |
 | The links you add to your card, if you add any | To show them to the other members |
 | Cards on boards, with who they are assigned to, and the comments on them | So that the community can organize its work |
-| Documents and your personal notes, with their earlier versions, who made them, who changed them last, who they are shared with and the comments on them | To write together, go back to an earlier version and choose who can read |
+| Documents and your personal notes, with their earlier versions, who made them, who changed them last, who they are shared with, the comments on them and the changes that members suggest, with who suggested them | To write together, go back to an earlier version and choose who can read |
 | Which accounts the staff believes belong to the same person, if they note it | For moderation |
 | Who invited you, if you joined with a direct invitation | For the invite ranking |
 | Warnings and mutes, with their reason and who gave them | For moderation |
@@ -122,7 +122,7 @@ Ogni community sceglie quali funzioni attivare. I conteggi dell'attività e il r
 | I tornei e le sfide a due che giochi, con mosse e risultati | Per farli funzionare e mostrare chi ha vinto |
 | I link che aggiungi alla tua scheda, se ne aggiungi | Per mostrarli agli altri membri |
 | Le schede delle bacheche, con la persona a cui sono affidate e i commenti | Perché la community possa organizzare il lavoro |
-| I documenti e le tue note personali, con le versioni precedenti, chi li ha creati, chi li ha modificati per ultimo, con chi sono condivisi e i commenti | Per scrivere insieme, tornare a una versione precedente e scegliere chi può leggere |
+| I documenti e le tue note personali, con le versioni precedenti, chi li ha creati, chi li ha modificati per ultimo, con chi sono condivisi, i commenti e le modifiche suggerite, con chi le ha proposte | Per scrivere insieme, tornare a una versione precedente e scegliere chi può leggere |
 | Quali account lo staff ritiene della stessa persona, se lo annota | Per la moderazione |
 | Chi ti ha invitato, se sei entrato con un invito diretto | Per la classifica degli inviti |
 | Avvisi e silenzi, con il motivo e chi li ha dati | Per la moderazione |
