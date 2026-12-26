@@ -36,6 +36,8 @@ Each community chooses which features to turn on. Activity counts and the log ar
 | A log of what happens: people joining and leaving, with their name, role changes, voice channels, moderation and settings changes | So that the staff can see what happened |
 | The text of deleted and edited messages, only if the community turns this option on | For moderation, in the log |
 | Announcements, settings and permissions written by the staff | To run the app |
+| When you joined, when you wrote your first message, which member welcomes you as a guide, when you were last active (a message, a reaction, time in voice or a visit to the panel), and which of the Gardener's notices and introductions were about you, with whether you then wrote or came back | So that the community can welcome newcomers, call back who disappeared and see if it helps |
+| Whether you offered to welcome newcomers, and whether you want to be called back | To respect your choice |
 | Your language, saved when you open the app | To write notifications in your language |
 
 If the community turns on the protection from suspicious joins, the app looks at the age of a new account, whether its name matches one of the staff, and how many people joined in a few minutes. It can alert the staff or stop the account from writing until the staff decides.
@@ -58,6 +60,7 @@ If the staff adds radio stations or YouTube videos, your device connects to that
 - Boards and documents can be seen by whoever can open their space: everyone, or the members and roles that the staff chose. The staff who manage boards and documents can open every space. A document can also be shared with other members.
 - Your personal notes can be opened in the app only by you, and by the members you share them with. The staff can't open them.
 - Whoever has a document open can see who else has it open and where their cursor is. This is kept only in memory and is not saved.
+- The people allowed to use the Gardener can see who joined and hasn't written yet, who used to be active and disappeared, when they were last active, and what the app did about it. A newcomer and their guide each see who the other is. The app can also introduce newcomers in the main chat.
 - Games for two can be seen only by the two who play. Linked accounts can be seen only by the staff.
 - Your tickets can be seen only by you and by the staff who handle tickets.
 - Root can access the data to run and protect its service.
@@ -71,6 +74,7 @@ Notifications are delivered through Root.
 - Confessions are deleted from the app once they are posted or refused. The message in the channel stays until someone deletes it. Reports and appeals are deleted about 100 days after they were sent, once they have been answered.
 - Settings backups are made at most once a day and the last 10 automatic and 10 manual ones are kept. They hold the settings and permissions, not what members wrote.
 - Daily activity and the results of the daily games are deleted after 100 days. Only your best score in 2048 stays.
+- What the Gardener did is deleted after 400 days.
 - A document keeps up to 30 earlier versions. They are deleted together with the document and its comments.
 - Everything else stays for as long as the community uses the app, also if you leave it. You can remove your birthday at any time. The staff can remove warnings, giveaways and announcements.
 - The developer keeps no copy of the data outside Root. Backups, and what remains on Root's servers after the app is removed, are managed by Root.
@@ -78,6 +82,7 @@ Notifications are delivered through Root.
 ## How to change or delete your data
 
 - You can change or remove your birthday in the app, leave a giveaway before it ends, withdraw from an event, change or remove the links in your card and delete your suggestions, your personal notes, the documents you made and your comments on documents.
+- On your Home in the app you can turn off the notifications that call you back and remind you to write, and stop welcoming newcomers.
 - The staff can remove warnings and change XP and coins.
 - For anything else, including a request to see or erase all your data, contact Root support, or open a request at the address below without including personal details, because it is public. The developer passes requests about personal data on to Root, which is responsible for the data on its platform.
 
@@ -129,6 +134,8 @@ Ogni community sceglie quali funzioni attivare. I conteggi dell'attività e il r
 | Un registro di ciò che succede: ingressi e uscite, con il nome, cambi di ruolo, canali vocali, moderazione e modifiche alle impostazioni | Perché lo staff possa vedere cosa è successo |
 | Il testo dei messaggi cancellati e modificati, solo se la community attiva questa opzione | Per la moderazione, nel registro |
 | Annunci, impostazioni e permessi scritti dallo staff | Per far funzionare l'app |
+| Quando sei entrato, quando hai scritto il primo messaggio, quale membro ti fa da guida, quando sei stato attivo l'ultima volta (un messaggio, una reazione, tempo in vocale o una visita al pannello) e quali avvisi e presentazioni del Giardiniere ti riguardano, con l'indicazione se poi hai scritto o sei tornato | Perché la community possa accogliere chi arriva, richiamare chi è sparito e vedere se serve |
+| Se ti sei offerto di accogliere chi arriva, e se vuoi essere richiamato | Per rispettare la tua scelta |
 | La tua lingua, salvata quando apri l'app | Per scrivere le notifiche nella tua lingua |
 
 Se la community attiva la protezione dagli ingressi sospetti, l'app guarda da quanto esiste un nuovo account, se il nome coincide con quello di qualcuno dello staff e quante persone sono entrate in pochi minuti. Può avvisare lo staff o impedire all'account di scrivere finché lo staff non decide.
@@ -151,6 +158,7 @@ Se lo staff aggiunge radio o video di YouTube, il tuo dispositivo si collega a q
 - Bacheche e documenti li vede chi può aprire il loro spazio: tutti, oppure i membri e i ruoli scelti dallo staff. Lo staff che gestisce bacheche e documenti può aprire ogni spazio. Un documento si può condividere anche con altri membri.
 - Le tue note personali, nell'app, le apri solo tu, insieme ai membri con cui le condividi. Lo staff non può aprirle.
 - Chi ha un documento aperto vede chi altro lo ha aperto e dove si trova il suo cursore. Resta solo in memoria e non viene salvato.
+- Chi ha il permesso di usare il Giardiniere vede chi è entrato e non ha ancora scritto, chi era attivo ed è sparito, quando è stato attivo l'ultima volta e che cosa ha fatto l'app. Chi arriva e la sua guida vedono ciascuno chi è l'altro. L'app può anche presentare chi arriva nella chat principale.
 - Le sfide a due le vedono solo i due che giocano. Gli account collegati li vede solo lo staff.
 - I tuoi ticket li vedi solo tu e lo staff che gestisce i ticket.
 - Root può accedere ai dati per far funzionare e proteggere il suo servizio.
@@ -164,6 +172,7 @@ Le notifiche passano da Root.
 - Le confessioni vengono eliminate dall'app quando sono pubblicate o rifiutate. Il messaggio nel canale resta finché qualcuno non lo elimina. Segnalazioni e ricorsi vengono eliminati circa 100 giorni dopo l'invio, se hanno avuto risposta.
 - I backup delle impostazioni sono al massimo uno al giorno e restano gli ultimi 10 automatici e 10 manuali. Contengono impostazioni e permessi, non ciò che i membri hanno scritto.
 - L'attività di ogni giorno e i risultati dei giochi del giorno vengono eliminati dopo 100 giorni. Resta solo il tuo record a 2048.
+- Ciò che ha fatto il Giardiniere viene eliminato dopo 400 giorni.
 - Di un documento restano al massimo 30 versioni precedenti. Vengono eliminate insieme al documento e ai suoi commenti.
 - Tutto il resto rimane finché la community usa l'app, anche se la lasci. Puoi togliere il compleanno in qualsiasi momento. Lo staff può togliere avvisi, giveaway e annunci.
 - Lo sviluppatore non conserva copie dei dati fuori da Root. I backup, e ciò che resta sui server di Root dopo la rimozione dell'app, sono gestiti da Root.
@@ -171,6 +180,7 @@ Le notifiche passano da Root.
 ## Come modificare o eliminare i tuoi dati
 
 - Puoi cambiare o togliere il compleanno dall'app, ritirarti da un giveaway prima che finisca o da un evento, cambiare o togliere i link della tua scheda ed eliminare i tuoi suggerimenti, le tue note personali, i documenti che hai creato e i tuoi commenti ai documenti.
+- Dalla tua Home nell'app puoi disattivare le notifiche che ti richiamano o ti invitano a scrivere, e smettere di accogliere chi arriva.
 - Lo staff può togliere gli avvisi e modificare XP e monete.
 - Per tutto il resto, compresa la richiesta di vedere o cancellare tutti i tuoi dati, contatta l'assistenza di Root oppure apri una richiesta all'indirizzo qui sotto, senza scrivere dati personali perché è pubblica. Lo sviluppatore inoltra a Root le richieste sui dati personali, perché Root è responsabile dei dati sulla sua piattaforma.
 
