@@ -41,6 +41,11 @@ Each community chooses which features to turn on. Activity counts and the log ar
 | The groups you create or join to play or do something together, with their title, note and time | So that members can find company |
 | How many times a day each ready-made answer was given, without who asked | So that the staff can see which answers help |
 | The panel as the staff arranged it, with its texts, pictures and pages, its earlier versions and who made them | To show it to members and go back to an earlier version |
+| When you confirm that you read an announcement, if the staff asked for it | So that the staff knows who has read it |
+| The roles you have for a limited time, until when and who gave them | To take them away when they end |
+| The reminders you write for yourself, with their time | To send you a notification |
+| The kinds of notifications you turned off, your quiet hours and your time zone | To send you only what you want, when you want it |
+| Notifications that arrive during your quiet hours, until these end | To deliver them afterwards |
 | Whether you offered to welcome newcomers, and whether you want to be called back | To respect your choice |
 | Your language, saved when you open the app | To write notifications in your language |
 
@@ -68,6 +73,8 @@ If the staff adds radio stations or YouTube videos, your device connects to that
 - When you play a sound, whoever is in the same voice channel with Canopy open sees that it was you. Which sounds you play is not saved.
 - Members can see who is in each group. When a group is created or starts, the app can write it in a channel, with the names of who is in it, and open a voice channel.
 - The staff can choose which roles see a page or a part of the panel. Whoever is allowed to arrange the panel sees all of it, also what isn't published yet.
+- Who has read an announcement, and who hasn't, can be seen by the staff who publish announcements. Your reminders can't be seen by anyone else in the app. The staff who give timed roles can see who has one.
+- The staff can turn the settings and the panel into a code, to use them in another community. It holds what the staff wrote there and the names of channels and roles, not the members' data. Whoever receives the code can read it.
 - Games for two can be seen only by the two who play. Linked accounts can be seen only by the staff.
 - Your tickets can be seen only by you and by the staff who handle tickets.
 - Root can access the data to run and protect its service.
@@ -86,13 +93,14 @@ Notifications are delivered through Root.
 - When the staff removes a sound it disappears from the app, but the file stays in Root's storage, because apps can't delete files there.
 - Groups are deleted about two hours after they start, or about three hours after they were created if they never fill up. How often each answer was given is deleted after 100 days.
 - The last 15 published versions of the panel are kept. Pictures added to it stay in Root's storage, also after they are removed from the panel.
+- A reminder is deleted once it has been sent, unless it repeats. You can delete it at any time. A timed role is deleted from the list when it ends, and the confirmations of an announcement are deleted with it.
 - Everything else stays for as long as the community uses the app, also if you leave it. You can remove your birthday at any time. The staff can remove warnings, giveaways and announcements.
 - The developer keeps no copy of the data outside Root. Backups, and what remains on Root's servers after the app is removed, are managed by Root.
 
 ## How to change or delete your data
 
 - You can change or remove your birthday in the app, leave a giveaway before it ends, withdraw from an event, change or remove the links in your card and delete your suggestions, your personal notes, the documents you made and your comments on documents.
-- On your Home in the app you can turn off the notifications that call you back and remind you to write, and stop welcoming newcomers.
+- On the page "For you" in the app you can turn off the notifications that call you back and remind you to write, and stop welcoming newcomers. There you also choose which notifications to receive and your quiet hours.
 - The staff can remove warnings and change XP and coins.
 - For anything else, including a request to see or erase all your data, contact Root support, or open a request at the address below without including personal details, because it is public. The developer passes requests about personal data on to Root, which is responsible for the data on its platform.
 
@@ -149,6 +157,11 @@ Ogni community sceglie quali funzioni attivare. I conteggi dell'attività e il r
 | I gruppi che crei o a cui ti unisci per giocare o fare qualcosa insieme, con titolo, nota e orario | Perché i membri possano trovare compagnia |
 | Quante volte al giorno viene data ogni risposta pronta, senza chi ha chiesto | Perché lo staff veda quali risposte servono |
 | Il pannello come lo ha sistemato lo staff, con testi, immagini e pagine, le versioni precedenti e chi le ha fatte | Per mostrarlo ai membri e tornare a una versione precedente |
+| Quando confermi di aver letto un annuncio, se lo staff lo ha chiesto | Perché lo staff sappia chi l'ha letto |
+| I ruoli che hai a tempo, fino a quando e chi te li ha dati | Per toglierli alla scadenza |
+| I promemoria che scrivi per te, con il loro orario | Per mandarti una notifica |
+| I tipi di notifica che hai spento, le tue ore di silenzio e il tuo fuso orario | Per mandarti solo quello che vuoi, quando vuoi |
+| Le notifiche che arrivano nelle ore di silenzio, finché non finiscono | Per consegnartele dopo |
 | Se ti sei offerto di accogliere chi arriva, e se vuoi essere richiamato | Per rispettare la tua scelta |
 | La tua lingua, salvata quando apri l'app | Per scrivere le notifiche nella tua lingua |
 
@@ -176,6 +189,8 @@ Se lo staff aggiunge radio o video di YouTube, il tuo dispositivo si collega a q
 - Quando usi un suono, chi è nello stesso canale vocale con Canopy aperta vede che sei stato tu. Quali suoni usi non viene salvato.
 - I membri vedono chi c'è in ogni gruppo. Quando un gruppo nasce o comincia, l'app può scriverlo in un canale, con i nomi di chi ne fa parte, e aprire un canale vocale.
 - Lo staff può scegliere quali ruoli vedono una pagina o una parte del pannello. Chi ha il permesso di sistemare il pannello lo vede tutto, anche ciò che non è ancora pubblicato.
+- Chi ha letto un annuncio, e chi no, lo vede lo staff che pubblica gli annunci. I tuoi promemoria non li vede nessun altro nell'app. Chi può dare ruoli a tempo vede chi ne ha uno.
+- Lo staff può trasformare le impostazioni e il pannello in un codice, per usarli in un'altra community. Contiene ciò che lo staff ha scritto lì e i nomi di canali e ruoli, non i dati dei membri. Chi riceve il codice può leggerlo.
 - Le sfide a due le vedono solo i due che giocano. Gli account collegati li vede solo lo staff.
 - I tuoi ticket li vedi solo tu e lo staff che gestisce i ticket.
 - Root può accedere ai dati per far funzionare e proteggere il suo servizio.
@@ -194,13 +209,14 @@ Le notifiche passano da Root.
 - Quando lo staff toglie un suono, sparisce dall'app, ma il file resta nello spazio di Root, perché le app non possono eliminare i file da lì.
 - I gruppi vengono eliminati circa due ore dopo l'inizio, o circa tre ore dopo la creazione se non si riempiono. Quante volte è stata data ogni risposta viene eliminato dopo 100 giorni.
 - Del pannello restano le ultime 15 versioni pubblicate. Le immagini aggiunte restano nello spazio di Root anche dopo essere state tolte dal pannello.
+- Un promemoria viene eliminato dopo l'invio, a meno che non si ripeta. Puoi eliminarlo in qualsiasi momento. Un ruolo a tempo sparisce dall'elenco quando finisce, e le conferme di lettura vengono eliminate insieme all'annuncio.
 - Tutto il resto rimane finché la community usa l'app, anche se la lasci. Puoi togliere il compleanno in qualsiasi momento. Lo staff può togliere avvisi, giveaway e annunci.
 - Lo sviluppatore non conserva copie dei dati fuori da Root. I backup, e ciò che resta sui server di Root dopo la rimozione dell'app, sono gestiti da Root.
 
 ## Come modificare o eliminare i tuoi dati
 
 - Puoi cambiare o togliere il compleanno dall'app, ritirarti da un giveaway prima che finisca o da un evento, cambiare o togliere i link della tua scheda ed eliminare i tuoi suggerimenti, le tue note personali, i documenti che hai creato e i tuoi commenti ai documenti.
-- Dalla tua Home nell'app puoi disattivare le notifiche che ti richiamano o ti invitano a scrivere, e smettere di accogliere chi arriva.
+- Dalla pagina "Per te" nell'app puoi disattivare le notifiche che ti richiamano o ti invitano a scrivere, e smettere di accogliere chi arriva. Lì scegli anche quali notifiche ricevere e le tue ore di silenzio.
 - Lo staff può togliere gli avvisi e modificare XP e monete.
 - Per tutto il resto, compresa la richiesta di vedere o cancellare tutti i tuoi dati, contatta l'assistenza di Root oppure apri una richiesta all'indirizzo qui sotto, senza scrivere dati personali perché è pubblica. Lo sviluppatore inoltra a Root le richieste sui dati personali, perché Root è responsabile dei dati sulla sua piattaforma.
 
