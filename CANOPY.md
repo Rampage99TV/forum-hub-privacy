@@ -25,6 +25,11 @@ Each community chooses which features to turn on. Activity counts and the log ar
 | Your votes in polls and on suggestions, and the suggestions you write | To count the votes and show the ideas |
 | Your answers and results in the daily games | For streaks, rankings and prizes |
 | Your XP, messages, reactions and finished games of each day | For daily quests, weekly and monthly rankings and the weekly summary |
+| Which trees you water in the community's forest, your team and your badges | For the forest, season rankings and prizes |
+| The tournaments and the games for two you play, with their moves and results | To run them and show the winners |
+| The links you add to your card, if you add any | To show them to the other members |
+| Cards on boards, with who they are assigned to, and documents, with who edited them last | So that the community can organize its work |
+| Which accounts the staff believes belong to the same person, if they note it | For moderation |
 | Who invited you, if you joined with a direct invitation | For the invite ranking |
 | Warnings and mutes, with their reason and who gave them | For moderation |
 | A log of what happens: people joining and leaving, with their name, role changes, voice channels, moderation and settings changes | So that the staff can see what happened |
@@ -42,11 +47,14 @@ Your name, picture and roles are read from Root when they are shown. Canopy does
 
 The data is stored on Root's servers, where the app runs. Canopy does not sell it and does not use it for advertising or to train AI models. If a community adds an RSS or Atom feed, the app downloads it from that website without sending any member data.
 
-- Members of the community can see levels, rankings, giveaway winners, announcements, who is going to an event, suggestions with their author, the most active members in the weekly summary, and what the app writes in the channels.
+If the staff adds radio stations or YouTube videos, your device connects to that website only when you start one, and the website can see your IP address and what is described in its own policy. YouTube videos use the player that YouTube calls "privacy-enhanced". Links in cards and partner communities open other websites. The sounds of the wood are made on your device.
+
+- Members of the community can see levels, rankings, giveaway winners, the card of each member with badges, team and links, the forest, tournaments, boards and documents that are not only for the staff, announcements, who is going to an event, suggestions with their author, the most active members in the weekly summary, and what the app writes in the channels.
 - The community's owner, the managers and the people they choose can see tickets, warnings, restrictions and the log, each according to their permissions. If a log channel is set, whoever can open that channel can read the log there.
 - In polls and suggestions the panel shows only how many votes there are, not who voted.
 - Your reports and appeals can be seen by you and by the staff who review them. A reported member is not told who reported them, and does not see the report in the app even if they are part of that staff. If the staff chose a channel for these notices, whoever can open it sees who was reported and the text.
 - Nobody can find out from the app who wrote a confession: your ID is not saved with it. It is only kept in memory for a short time, without the text, to limit how often you can send one.
+- Games for two can be seen only by the two who play. Linked accounts can be seen only by the staff.
 - Your tickets can be seen only by you and by the staff who handle tickets.
 - Root can access the data to run and protect its service.
 - If the community has turned on developer logs, the developer can see technical error messages from the app. They are used only to fix problems, and may include a user ID or part of the content that caused the error.
@@ -64,7 +72,7 @@ Notifications are delivered through Root.
 
 ## How to change or delete your data
 
-- You can change or remove your birthday in the app, leave a giveaway before it ends, withdraw from an event and delete your suggestions.
+- You can change or remove your birthday in the app, leave a giveaway before it ends, withdraw from an event, change or remove the links in your card and delete your suggestions.
 - The staff can remove warnings and change XP and coins.
 - For anything else, including a request to see or erase all your data, contact Root support, or open a request at the address below without including personal details, because it is public. The developer passes requests about personal data on to Root, which is responsible for the data on its platform.
 
@@ -105,6 +113,11 @@ Ogni community sceglie quali funzioni attivare. I conteggi dell'attività e il r
 | I tuoi voti nei sondaggi e ai suggerimenti, e i suggerimenti che scrivi | Per contare i voti e mostrare le idee |
 | Le tue risposte e i risultati nei giochi del giorno | Per serie di giorni, classifiche e premi |
 | XP, messaggi, reazioni e giochi finiti di ogni giorno | Per missioni giornaliere, classifiche della settimana e del mese e riepilogo settimanale |
+| Quali alberi annaffi nella foresta della community, la tua squadra e le tue medaglie | Per la foresta, le classifiche di stagione e i premi |
+| I tornei e le sfide a due che giochi, con mosse e risultati | Per farli funzionare e mostrare chi ha vinto |
+| I link che aggiungi alla tua scheda, se ne aggiungi | Per mostrarli agli altri membri |
+| Le schede delle bacheche, con la persona a cui sono affidate, e i documenti, con chi li ha modificati per ultimo | Perché la community possa organizzare il lavoro |
+| Quali account lo staff ritiene della stessa persona, se lo annota | Per la moderazione |
 | Chi ti ha invitato, se sei entrato con un invito diretto | Per la classifica degli inviti |
 | Avvisi e silenzi, con il motivo e chi li ha dati | Per la moderazione |
 | Un registro di ciò che succede: ingressi e uscite, con il nome, cambi di ruolo, canali vocali, moderazione e modifiche alle impostazioni | Perché lo staff possa vedere cosa è successo |
@@ -122,11 +135,14 @@ Nome, immagine del profilo e ruoli vengono letti da Root quando servono. Canopy 
 
 I dati si trovano sui server di Root, dove l'app viene eseguita. Canopy non li vende e non li usa per pubblicità o per addestrare modelli di IA. Se una community aggiunge un feed RSS o Atom, l'app lo scarica da quel sito senza inviare dati dei membri.
 
-- I membri della community vedono livelli, classifiche, vincitori dei giveaway, annunci, chi partecipa a un evento, i suggerimenti con il loro autore, i membri più attivi nel riepilogo settimanale, e ciò che l'app scrive nei canali.
+Se lo staff aggiunge radio o video di YouTube, il tuo dispositivo si collega a quel sito solo quando ne avvii uno, e il sito può vedere il tuo indirizzo IP e quanto descritto nella sua informativa. I video di YouTube usano il lettore che YouTube chiama "con privacy avanzata". I link nelle schede e quelli delle community amiche aprono altri siti. I suoni del bosco vengono creati sul tuo dispositivo.
+
+- I membri della community vedono livelli, classifiche, vincitori dei giveaway, la scheda di ogni membro con medaglie, squadra e link, la foresta, i tornei, le bacheche e i documenti non riservati allo staff, annunci, chi partecipa a un evento, i suggerimenti con il loro autore, i membri più attivi nel riepilogo settimanale, e ciò che l'app scrive nei canali.
 - L'owner della community, i gestori e le persone scelte da loro vedono ticket, avvisi, restrizioni e registro, ognuno secondo i propri permessi. Se è impostato un canale del registro, chi può aprirlo legge lì il registro.
 - Di sondaggi e suggerimenti il pannello mostra solo quanti voti ci sono, non chi ha votato.
 - Le tue segnalazioni e i tuoi ricorsi li vedi tu e lo staff che li valuta. A chi viene segnalato non viene detto da chi, e nell'app non vede la segnalazione nemmeno se fa parte di quello staff. Se lo staff ha scelto un canale per questi avvisi, chi può aprirlo vede chi è stato segnalato e il testo.
 - Dall'app nessuno può scoprire chi ha scritto una confessione: il tuo ID non viene salvato insieme al testo. Resta solo in memoria per poco tempo, senza il testo, per limitare quante ne puoi inviare.
+- Le sfide a due le vedono solo i due che giocano. Gli account collegati li vede solo lo staff.
 - I tuoi ticket li vedi solo tu e lo staff che gestisce i ticket.
 - Root può accedere ai dati per far funzionare e proteggere il suo servizio.
 - Se la community ha attivato i log per gli sviluppatori, lo sviluppatore può vedere i messaggi di errore tecnici dell'app. Servono solo a risolvere i problemi e possono contenere un ID utente o parte del contenuto che ha causato l'errore.
@@ -144,7 +160,7 @@ Le notifiche passano da Root.
 
 ## Come modificare o eliminare i tuoi dati
 
-- Puoi cambiare o togliere il compleanno dall'app, ritirarti da un giveaway prima che finisca o da un evento, ed eliminare i tuoi suggerimenti.
+- Puoi cambiare o togliere il compleanno dall'app, ritirarti da un giveaway prima che finisca o da un evento, cambiare o togliere i link della tua scheda ed eliminare i tuoi suggerimenti.
 - Lo staff può togliere gli avvisi e modificare XP e monete.
 - Per tutto il resto, compresa la richiesta di vedere o cancellare tutti i tuoi dati, contatta l'assistenza di Root oppure apri una richiesta all'indirizzo qui sotto, senza scrivere dati personali perché è pubblica. Lo sviluppatore inoltra a Root le richieste sui dati personali, perché Root è responsabile dei dati sulla sua piattaforma.
 
