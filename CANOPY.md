@@ -44,6 +44,10 @@ Each community chooses which features to turn on. Activity counts and the log ar
 | When you confirm that you read an announcement, if the staff asked for it | So that the staff knows who has read it |
 | The roles you have for a limited time, until when and who gave them | To take them away when they end |
 | The reminders you write for yourself, with their time | To send you a notification |
+| The trading cards you collected, the packs you opened today, the swaps you offered, and whether you asked not to be a card | So that members can collect and swap cards |
+| Your strike of the day against the boss of the week, and your minutes in voice of each day | To run the boss of the week and give its prize |
+| The quizzes that the staff writes, and who wrote them | To play them live |
+| The drawings that you choose to add to the gallery, with the word, your name and who likes them | To show them in the community's gallery |
 | The kinds of notifications you turned off, your quiet hours and your time zone | To send you only what you want, when you want it |
 | Notifications that arrive during your quiet hours, until these end | To deliver them afterwards |
 | Whether you offered to welcome newcomers, and whether you want to be called back | To respect your choice |
@@ -75,6 +79,9 @@ If the staff adds radio stations or YouTube videos, your device connects to that
 - The staff can choose which roles see a page or a part of the panel. Whoever is allowed to arrange the panel sees all of it, also what isn't published yet.
 - Who has read an announcement, and who hasn't, can be seen by the staff who publish announcements. Your reminders can't be seen by anyone else in the app. The staff who give timed roles can see who has one.
 - The staff can turn the settings and the panel into a code, to use them in another community. It holds what the staff wrote there and the names of channels and roles, not the members' data. Whoever receives the code can read it.
+- If the community uses trading cards, your name, picture, level, number of messages and minutes in voice are on a card that other members can find. You can opt out on the page "Cards" or "For you", and your card disappears from every album. Of your album, the others can see only what you have more than once.
+- In a live quiz everyone sees the best scores. Your answers aren't saved: they are forgotten when the quiz closes.
+- The rooms of the party games, with their chat, clues, votes and drawings, are only in memory: nothing is saved, and they are forgotten when the room closes, except the drawings you add to the gallery. You and the staff can remove those at any time.
 - Games for two can be seen only by the two who play. Linked accounts can be seen only by the staff.
 - Your tickets can be seen only by you and by the staff who handle tickets.
 - Root can access the data to run and protect its service.
@@ -93,6 +100,7 @@ Notifications are delivered through Root.
 - When the staff removes a sound it disappears from the app, but the file stays in Root's storage, because apps can't delete files there.
 - Groups are deleted about two hours after they start, or about three hours after they were created if they never fill up. How often each answer was given is deleted after 100 days.
 - The last 15 published versions of the panel are kept. Pictures added to it stay in Root's storage, also after they are removed from the panel.
+- Swap offers are deleted after three days, and strikes against a boss after 30.
 - A reminder is deleted once it has been sent, unless it repeats. You can delete it at any time. A timed role is deleted from the list when it ends, and the confirmations of an announcement are deleted with it.
 - Everything else stays for as long as the community uses the app, also if you leave it. You can remove your birthday at any time. The staff can remove warnings, giveaways and announcements.
 - The developer keeps no copy of the data outside Root. Backups, and what remains on Root's servers after the app is removed, are managed by Root.
@@ -160,6 +168,10 @@ Ogni community sceglie quali funzioni attivare. I conteggi dell'attività e il r
 | Quando confermi di aver letto un annuncio, se lo staff lo ha chiesto | Perché lo staff sappia chi l'ha letto |
 | I ruoli che hai a tempo, fino a quando e chi te li ha dati | Per toglierli alla scadenza |
 | I promemoria che scrivi per te, con il loro orario | Per mandarti una notifica |
+| Le carte che hai trovato, le bustine aperte oggi, gli scambi proposti e se hai chiesto di non essere una carta | Perché i membri possano collezionare e scambiare le carte |
+| Il tuo colpo del giorno al boss della settimana, e i tuoi minuti in vocale di ogni giorno | Per far funzionare il boss della settimana e dare il premio |
+| I quiz che scrive lo staff, e chi li ha scritti | Per giocarli dal vivo |
+| I disegni che scegli di mettere nella galleria, con la parola, il tuo nome e a chi piacciono | Per mostrarli nella galleria della community |
 | I tipi di notifica che hai spento, le tue ore di silenzio e il tuo fuso orario | Per mandarti solo quello che vuoi, quando vuoi |
 | Le notifiche che arrivano nelle ore di silenzio, finché non finiscono | Per consegnartele dopo |
 | Se ti sei offerto di accogliere chi arriva, e se vuoi essere richiamato | Per rispettare la tua scelta |
@@ -191,6 +203,9 @@ Se lo staff aggiunge radio o video di YouTube, il tuo dispositivo si collega a q
 - Lo staff può scegliere quali ruoli vedono una pagina o una parte del pannello. Chi ha il permesso di sistemare il pannello lo vede tutto, anche ciò che non è ancora pubblicato.
 - Chi ha letto un annuncio, e chi no, lo vede lo staff che pubblica gli annunci. I tuoi promemoria non li vede nessun altro nell'app. Chi può dare ruoli a tempo vede chi ne ha uno.
 - Lo staff può trasformare le impostazioni e il pannello in un codice, per usarli in un'altra community. Contiene ciò che lo staff ha scritto lì e i nomi di canali e ruoli, non i dati dei membri. Chi riceve il codice può leggerlo.
+- Se la community usa le carte da collezione, il tuo nome, la tua immagine, il livello, il numero di messaggi e i minuti in vocale sono su una carta che gli altri membri possono trovare. Puoi toglierti dalla pagina "Carte" o "Per te", e la tua carta sparisce da tutti gli album. Del tuo album gli altri vedono solo quello che hai più di una volta.
+- In un quiz dal vivo tutti vedono i punteggi migliori. Le tue risposte non vengono salvate: si perdono quando il quiz si chiude.
+- Le stanze dei giochi di gruppo, con chat, indizi, voti e disegni, stanno solo in memoria: non viene salvato nulla e si perdono quando la stanza si chiude, tranne i disegni che metti nella galleria. Quelli potete toglierli in ogni momento tu e lo staff.
 - Le sfide a due le vedono solo i due che giocano. Gli account collegati li vede solo lo staff.
 - I tuoi ticket li vedi solo tu e lo staff che gestisce i ticket.
 - Root può accedere ai dati per far funzionare e proteggere il suo servizio.
@@ -209,6 +224,7 @@ Le notifiche passano da Root.
 - Quando lo staff toglie un suono, sparisce dall'app, ma il file resta nello spazio di Root, perché le app non possono eliminare i file da lì.
 - I gruppi vengono eliminati circa due ore dopo l'inizio, o circa tre ore dopo la creazione se non si riempiono. Quante volte è stata data ogni risposta viene eliminato dopo 100 giorni.
 - Del pannello restano le ultime 15 versioni pubblicate. Le immagini aggiunte restano nello spazio di Root anche dopo essere state tolte dal pannello.
+- Le proposte di scambio vengono eliminate dopo tre giorni, e i colpi a un boss dopo 30.
 - Un promemoria viene eliminato dopo l'invio, a meno che non si ripeta. Puoi eliminarlo in qualsiasi momento. Un ruolo a tempo sparisce dall'elenco quando finisce, e le conferme di lettura vengono eliminate insieme all'annuncio.
 - Tutto il resto rimane finché la community usa l'app, anche se la lasci. Puoi togliere il compleanno in qualsiasi momento. Lo staff può togliere avvisi, giveaway e annunci.
 - Lo sviluppatore non conserva copie dei dati fuori da Root. I backup, e ciò che resta sui server di Root dopo la rimozione dell'app, sono gestiti da Root.
