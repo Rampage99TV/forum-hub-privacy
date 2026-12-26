@@ -39,6 +39,8 @@ Each community chooses which features to turn on. Activity counts and the log ar
 | When you joined, when you wrote your first message, which member welcomes you as a guide, when you were last active (a message, a reaction, time in voice or a visit to the panel), and which of the Gardener's notices and introductions were about you, with whether you then wrote or came back | So that the community can welcome newcomers, call back who disappeared and see if it helps |
 | The sounds the staff adds to the soundboard, with who added them | So that members can play them |
 | The groups you create or join to play or do something together, with their title, note and time | So that members can find company |
+| The video games you say you play: platform, name in the game, region, rank in each mode and, if the staff checks ranks, the screenshot you add | So that members can find each other, and to give the role of your rank |
+| Your team, the matches you play with time, room, password, message and result, your points in the community's ranking, and the cups and leagues you join | To organize matches, cups and leagues |
 | How many times a day each ready-made answer was given, without who asked | So that the staff can see which answers help |
 | The panel as the staff arranged it, with its texts, pictures and pages, its earlier versions and who made them | To show it to members and go back to an earlier version |
 | When you confirm that you read an announcement, if the staff asked for it | So that the staff knows who has read it |
@@ -97,6 +99,7 @@ If the staff adds radio stations or YouTube videos, they open outside the app, a
 - The people allowed to use the Gardener can see who joined and hasn't written yet, who used to be active and disappeared, when they were last active, and what the app did about it. A newcomer and their guide each see who the other is. The app can also introduce newcomers in the main chat.
 - When you play a sound, whoever is in the same voice channel with Canopy open sees that it was you. Which sounds you play is not saved.
 - Members can see who is in each group. When a group is created or starts, the app can write it in a channel, with the names of who is in it, and open a voice channel.
+- Members can see the games you play, with your name in the game, platform, region and ranks, and the teams, matches, results and rankings. The rank you ask for and its screenshot can be seen in the app only by you and by the staff who manage roles, until they answer. The room and password of a match can be seen only by who plays it and by the staff who manage events. The app can write matches, cups and results in a channel. Canopy isn't connected to the games: it knows only what you and the other members write.
 - The staff can choose which roles see a page or a part of the panel. Whoever is allowed to arrange the panel sees all of it, also what isn't published yet.
 - Who has read an announcement, and who hasn't, can be seen by the staff who publish announcements. Your reminders can't be seen by anyone else in the app. The staff who give timed roles can see who has one.
 - The staff can turn the settings and the panel into a code, to use them in another community. It holds what the staff wrote there and the names of channels and roles, not the members' data. Whoever receives the code can read it.
@@ -135,6 +138,7 @@ Notifications are delivered through Root.
 - A document keeps up to 30 earlier versions. They are deleted together with the document and its comments.
 - When the staff removes a sound it disappears from the app, but the file stays in Root's storage, because apps can't delete files there.
 - Groups are deleted about two hours after they start, or about three hours after they were created if they never fill up. How often each answer was given is deleted after 100 days.
+- What you wrote about a game is deleted when you choose "I don't play it any more" or leave the community, and you also leave your teams then. After the staff answers, the app no longer keeps the link to the screenshot, but the file stays in Root's storage, because apps can't delete files there. The room and password of a match are deleted when it ends. Matches outside cups and leagues are deleted after 200 days, or 30 if they were called off. Cups and leagues, with their matches, stay until the staff deletes them. Points in the ranking stay.
 - The last 15 published versions of the panel are kept. Pictures added to it stay in Root's storage, also after they are removed from the panel.
 - Swap offers are deleted after three days, and strikes against a boss after 30.
 - Applications are deleted a year after they were closed, and thanks after 400 days. You can delete a thanks you gave or received. Staff notes are deleted 30 days after they are marked as done.
@@ -204,6 +208,8 @@ Ogni community sceglie quali funzioni attivare. I conteggi dell'attività e il r
 | Quando sei entrato, quando hai scritto il primo messaggio, quale membro ti fa da guida, quando sei stato attivo l'ultima volta (un messaggio, una reazione, tempo in vocale o una visita al pannello) e quali avvisi e presentazioni del Giardiniere ti riguardano, con l'indicazione se poi hai scritto o sei tornato | Perché la community possa accogliere chi arriva, richiamare chi è sparito e vedere se serve |
 | I suoni che lo staff aggiunge alla soundboard, con chi li ha aggiunti | Perché i membri possano usarli |
 | I gruppi che crei o a cui ti unisci per giocare o fare qualcosa insieme, con titolo, nota e orario | Perché i membri possano trovare compagnia |
+| I videogiochi a cui dici di giocare: piattaforma, nome nel gioco, regione, rank in ogni modalità e, se lo staff controlla i rank, lo screenshot che alleghi | Perché i membri si trovino tra loro, e per darti il ruolo del tuo rank |
+| La tua squadra, le partite che giochi con orario, stanza, password, messaggio e risultato, i tuoi punti nella classifica della community, le coppe e i campionati a cui ti iscrivi | Per organizzare partite, coppe e campionati |
 | Quante volte al giorno viene data ogni risposta pronta, senza chi ha chiesto | Perché lo staff veda quali risposte servono |
 | Il pannello come lo ha sistemato lo staff, con testi, immagini e pagine, le versioni precedenti e chi le ha fatte | Per mostrarlo ai membri e tornare a una versione precedente |
 | Quando confermi di aver letto un annuncio, se lo staff lo ha chiesto | Perché lo staff sappia chi l'ha letto |
@@ -262,6 +268,7 @@ Se lo staff aggiunge radio o video di YouTube, si aprono fuori dall'app, e solo 
 - Chi ha il permesso di usare il Giardiniere vede chi è entrato e non ha ancora scritto, chi era attivo ed è sparito, quando è stato attivo l'ultima volta e che cosa ha fatto l'app. Chi arriva e la sua guida vedono ciascuno chi è l'altro. L'app può anche presentare chi arriva nella chat principale.
 - Quando usi un suono, chi è nello stesso canale vocale con Canopy aperta vede che sei stato tu. Quali suoni usi non viene salvato.
 - I membri vedono chi c'è in ogni gruppo. Quando un gruppo nasce o comincia, l'app può scriverlo in un canale, con i nomi di chi ne fa parte, e aprire un canale vocale.
+- I membri vedono a quali giochi giochi, con il tuo nome nel gioco, piattaforma, regione e rank, e le squadre, le partite, i risultati e le classifiche. Il rank che chiedi e il suo screenshot nell'app li vedono solo tu e lo staff che gestisce i ruoli, finché non rispondono. Stanza e password di una partita le vedono solo chi la gioca e lo staff che gestisce gli eventi. L'app può scrivere partite, coppe e risultati in un canale. Canopy non è collegata ai giochi: sa solo ciò che scrivete tu e gli altri membri.
 - Lo staff può scegliere quali ruoli vedono una pagina o una parte del pannello. Chi ha il permesso di sistemare il pannello lo vede tutto, anche ciò che non è ancora pubblicato.
 - Chi ha letto un annuncio, e chi no, lo vede lo staff che pubblica gli annunci. I tuoi promemoria non li vede nessun altro nell'app. Chi può dare ruoli a tempo vede chi ne ha uno.
 - Lo staff può trasformare le impostazioni e il pannello in un codice, per usarli in un'altra community. Contiene ciò che lo staff ha scritto lì e i nomi di canali e ruoli, non i dati dei membri. Chi riceve il codice può leggerlo.
@@ -300,6 +307,7 @@ Le notifiche passano da Root.
 - Di un documento restano al massimo 30 versioni precedenti. Vengono eliminate insieme al documento e ai suoi commenti.
 - Quando lo staff toglie un suono, sparisce dall'app, ma il file resta nello spazio di Root, perché le app non possono eliminare i file da lì.
 - I gruppi vengono eliminati circa due ore dopo l'inizio, o circa tre ore dopo la creazione se non si riempiono. Quante volte è stata data ogni risposta viene eliminato dopo 100 giorni.
+- Ciò che hai scritto su un gioco viene eliminato quando scegli "Non ci gioco più" o lasci la community, e in quel caso esci anche dalle squadre. Dopo la risposta dello staff l'app non conserva più il collegamento allo screenshot, ma il file resta nello spazio di Root, perché le app non possono eliminare i file da lì. Stanza e password di una partita vengono eliminate quando finisce. Le partite fuori da coppe e campionati vengono eliminate dopo 200 giorni, o dopo 30 se sono saltate. Coppe e campionati, con le loro partite, restano finché lo staff non li elimina. I punti in classifica restano.
 - Del pannello restano le ultime 15 versioni pubblicate. Le immagini aggiunte restano nello spazio di Root anche dopo essere state tolte dal pannello.
 - Le proposte di scambio vengono eliminate dopo tre giorni, e i colpi a un boss dopo 30.
 - Le candidature vengono eliminate un anno dopo la chiusura, i grazie dopo 400 giorni. Puoi eliminare un grazie che hai dato o ricevuto. Le note dello staff si eliminano 30 giorni dopo essere state segnate come fatte.
