@@ -37,7 +37,7 @@ Each community chooses which features to turn on. Activity counts and the log ar
 | The text of deleted and edited messages, only if the community turns this option on | For moderation, in the log |
 | Announcements, settings and permissions written by the staff | To run the app |
 | When you joined, when you wrote your first message, which member welcomes you as a guide, when you were last active (a message, a reaction, time in voice or a visit to the panel), and which of the Gardener's notices and introductions were about you, with whether you then wrote or came back | So that the community can welcome newcomers, call back who disappeared and see if it helps |
-| The sounds the staff adds to the soundboard, without who added them | So that members can play them |
+| The sounds the staff adds to the soundboard, with who added them | So that members can play them |
 | Whether you offered to welcome newcomers, and whether you want to be called back | To respect your choice |
 | Your language, saved when you open the app | To write notifications in your language |
 
@@ -138,7 +138,7 @@ Ogni community sceglie quali funzioni attivare. I conteggi dell'attività e il r
 | Il testo dei messaggi cancellati e modificati, solo se la community attiva questa opzione | Per la moderazione, nel registro |
 | Annunci, impostazioni e permessi scritti dallo staff | Per far funzionare l'app |
 | Quando sei entrato, quando hai scritto il primo messaggio, quale membro ti fa da guida, quando sei stato attivo l'ultima volta (un messaggio, una reazione, tempo in vocale o una visita al pannello) e quali avvisi e presentazioni del Giardiniere ti riguardano, con l'indicazione se poi hai scritto o sei tornato | Perché la community possa accogliere chi arriva, richiamare chi è sparito e vedere se serve |
-| I suoni che lo staff aggiunge alla soundboard, senza chi li ha aggiunti | Perché i membri possano usarli |
+| I suoni che lo staff aggiunge alla soundboard, con chi li ha aggiunti | Perché i membri possano usarli |
 | Se ti sei offerto di accogliere chi arriva, e se vuoi essere richiamato | Per rispettare la tua scelta |
 | La tua lingua, salvata quando apri l'app | Per scrivere le notifiche nella tua lingua |
 
