@@ -57,6 +57,11 @@ Each community chooses which features to turn on. Activity counts and the log ar
 | Which events you came to, and whether you were counted from the voice channel, from the panel or by the staff | To know who took part and give the prize |
 | The hours in which you say you can, when members look for a common time | To find when everyone is there |
 | Which version of the community's rules you accepted, and when | To know who has read them |
+| Messages that someone saves to the library with a reaction, with their text, who wrote them, who saved them and a link | To find them again by topic |
+| How many minutes and rounds you finish each day with the shared timer | For the weekly ranking and the prizes |
+| The skills you add to say what you can help with, with your note | So that members who need a hand can find you |
+| The movements of the shared fund that the staff writes down, with who wrote them. No payment data | So that everyone can see the community's expenses |
+| How you like to read the panel: text size, font, spacing, contrast, animations | To show it to you the same way on every device |
 | When you last opened the panel, and the visit before | To show you what happened while you were away |
 | Your messages, reactions, voice minutes and finished games of each month | For the recap of your year |
 | The kinds of notifications you turned off, your quiet hours and your time zone | To send you only what you want, when you want it |
@@ -99,6 +104,8 @@ If the staff adds radio stations or YouTube videos, your device connects to that
 - Your answers to a form can be read by you and by the staff who manage events. Everyone sees only how many places are taken.
 - Everyone sees how many people came to an event. Who came, and who said they would and didn't, can be seen by the staff who manage events.
 - The hours you mark to find a common time can be seen by all the members.
+- Every member can read the messages saved to the library. The staff chooses the channels they can come from, and who can save them. If one of your messages is there, you can remove it.
+- Every member can see your skills, the shared fund, who is in a session with the shared timer and the five members with the most minutes in the week. Your reading choices are shown to nobody.
 - The staff who manage the settings can see who hasn't accepted the rules yet.
 - The recap of your year is shown only to you. If you choose to share it, the app writes a summary in the chat.
 - The owner and the managers can look at the panel as a member with some roles would see it. It shows them nothing that they can't already open, and it doesn't show them another person's panel.
@@ -124,6 +131,7 @@ Notifications are delivered through Root.
 - Applications are deleted a year after they were closed, and thanks after 400 days. You can delete a thanks you gave or received. Staff notes are deleted 30 days after they are marked as done.
 - The steps of the season path are forgotten when the season ends. Contests stay until the staff deletes them, and you can withdraw your entry while the contest is open. Pictures stay in Root's storage, also after that.
 - Searches for a common time are deleted 30 days after their last day. Forms and events, with their answers and who came, stay until the staff deletes them. You can withdraw your answers at any time.
+- A message saved to the library is also removed from there when it is deleted from the chat while the app is running. Minutes with the shared timer are deleted after 100 days. You can remove your skills at any time. The staff can delete a movement of the shared fund, and its amount and description stay in the log.
 - A reminder is deleted once it has been sent, unless it repeats. You can delete it at any time. A timed role is deleted from the list when it ends, and the confirmations of an announcement are deleted with it.
 - Everything else stays for as long as the community uses the app, also if you leave it. You can remove your birthday at any time. The staff can remove warnings, giveaways and announcements.
 - The developer keeps no copy of the data outside Root. Backups, and what remains on Root's servers after the app is removed, are managed by Root.
@@ -204,6 +212,11 @@ Ogni community sceglie quali funzioni attivare. I conteggi dell'attività e il r
 | A quali eventi c'eri, e se risulta dal canale vocale, dal pannello o dallo staff | Per sapere chi ha partecipato e dare il premio |
 | Le ore in cui dici di potere, quando i membri cercano un momento comune | Per trovare quando ci siete tutti |
 | Quale versione delle regole della community hai accettato, e quando | Per sapere chi le ha lette |
+| I messaggi che qualcuno salva nella raccolta con una reazione, con il testo, chi li ha scritti, chi li ha salvati e un link | Per ritrovarli per argomento |
+| Quanti minuti e quanti giri finisci ogni giorno con il timer comune | Per la classifica della settimana e i premi |
+| Le capacità che aggiungi per dire in che cosa puoi aiutare, con la tua nota | Perché chi ha bisogno di una mano possa trovarti |
+| I movimenti della cassa comune che scrive lo staff, con chi li ha scritti. Nessun dato di pagamento | Perché tutti vedano le spese della community |
+| Come preferisci leggere il pannello: grandezza del testo, carattere, spazi, contrasto, animazioni | Per mostrartelo allo stesso modo su ogni dispositivo |
 | Quando hai aperto il pannello l'ultima volta, e la visita precedente | Per mostrarti che cosa è successo mentre non c'eri |
 | Messaggi, reazioni, minuti in vocale e giochi finiti di ogni mese | Per il riassunto del tuo anno |
 | I tipi di notifica che hai spento, le tue ore di silenzio e il tuo fuso orario | Per mandarti solo quello che vuoi, quando vuoi |
@@ -246,6 +259,8 @@ Se lo staff aggiunge radio o video di YouTube, il tuo dispositivo si collega a q
 - Le risposte a un modulo le leggi solo tu e lo staff che gestisce gli eventi. Tutti vedono soltanto quanti posti sono presi.
 - Quante persone c'erano a un evento lo vedono tutti. Chi c'era, e chi aveva detto di venire e non c'era, lo vede lo staff che gestisce gli eventi.
 - Le ore che segni per trovare un momento comune le vedono tutti i membri.
+- I messaggi salvati nella raccolta li leggono tutti i membri. Lo staff sceglie da quali canali possono arrivare e chi può salvarli. Se c'è un tuo messaggio, puoi toglierlo.
+- Le tue capacità, la cassa comune, chi è in una sessione con il timer comune e i cinque membri con più minuti nella settimana li vedono tutti i membri. Le tue scelte di lettura non le vede nessuno.
 - Chi gestisce le impostazioni vede chi non ha ancora accettato le regole.
 - Il riassunto del tuo anno lo vedi solo tu. Se scegli di raccontarlo, l'app ne scrive una sintesi in chat.
 - L'owner e i manager possono guardare il pannello come lo vedrebbe un membro con certi ruoli. Non mostra loro nulla che non possano già aprire, e non è il pannello di un'altra persona.
@@ -271,6 +286,7 @@ Le notifiche passano da Root.
 - Le candidature vengono eliminate un anno dopo la chiusura, i grazie dopo 400 giorni. Puoi eliminare un grazie che hai dato o ricevuto. Le note dello staff si eliminano 30 giorni dopo essere state segnate come fatte.
 - I passi del percorso si dimenticano quando finisce la stagione. I concorsi restano finché lo staff non li elimina, e puoi ritirarti finché il concorso è aperto. Le immagini restano nello spazio di Root, anche dopo.
 - Le ricerche di un momento comune si eliminano 30 giorni dopo il loro ultimo giorno. Moduli ed eventi, con le risposte e chi c'era, restano finché lo staff non li elimina. Puoi ritirare le tue risposte in ogni momento.
+- Un messaggio salvato nella raccolta sparisce anche da lì quando viene eliminato dalla chat mentre l'app è in funzione. I minuti con il timer comune si eliminano dopo 100 giorni. Puoi togliere le tue capacità in ogni momento. Lo staff può eliminare un movimento della cassa, e importo e descrizione restano nel registro.
 - Un promemoria viene eliminato dopo l'invio, a meno che non si ripeta. Puoi eliminarlo in qualsiasi momento. Un ruolo a tempo sparisce dall'elenco quando finisce, e le conferme di lettura vengono eliminate insieme all'annuncio.
 - Tutto il resto rimane finché la community usa l'app, anche se la lasci. Puoi togliere il compleanno in qualsiasi momento. Lo staff può togliere avvisi, giveaway e annunci.
 - Lo sviluppatore non conserva copie dei dati fuori da Root. I backup, e ciò che resta sui server di Root dopo la rimozione dell'app, sono gestiti da Root.
