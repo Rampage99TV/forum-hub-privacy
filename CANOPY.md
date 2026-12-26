@@ -61,6 +61,11 @@ Each community chooses which features to turn on. Activity counts and the log ar
 | How many minutes and rounds you finish each day with the shared timer | For the weekly ranking and the prizes |
 | The skills you add to say what you can help with, with your note | So that members who need a hand can find you |
 | The movements of the shared fund that the staff writes down, with who wrote them. No payment data | So that everyone can see the community's expenses |
+| Your guesses in predictions, with the coins you put in and got | To share out the coins |
+| How far you are in each treasure hunt, and when you finish it | To show the next clue and the ranking |
+| If you join a gift exchange: your wish, who you give to, the message with the gift and the thank-you | To run the exchange |
+| What you write in a time capsule | To show it on the day it opens |
+| The challenges you join, and the days you mark as done | To show your progress and give the prize |
 | How you like to read the panel: text size, font, spacing, contrast, animations | To show it to you the same way on every device |
 | When you last opened the panel, and the visit before | To show you what happened while you were away |
 | Your messages, reactions, voice minutes and finished games of each month | For the recap of your year |
@@ -106,6 +111,10 @@ If the staff adds radio stations or YouTube videos, your device connects to that
 - The hours you mark to find a common time can be seen by all the members.
 - Every member can read the messages saved to the library. The staff chooses the channels they can come from, and who can save them. If one of your messages is there, you can remove it.
 - Every member can see your skills, the shared fund, who is in a session with the shared timer and the five members with the most minutes in the week. Your reading choices are shown to nobody.
+- When you watch a video together, whoever is on that page sees that you are there, which videos you add and your reactions. This is only in memory and is not saved. The video comes from YouTube, as described above.
+- In predictions the panel shows how many people chose each answer and how many coins, not who. Who finished a treasure hunt, and who takes part in a challenge with their days done, can be seen by all the members.
+- In a gift exchange everyone sees who takes part. Your wish can be read in the app only by who gives you the gift, and the gift and the thank-you only by the two of you. Who gave to whom is shown to all who can open the page once the exchange ends, and to nobody before.
+- Until a time capsule opens, the app shows what you wrote only to you: not even the staff can read it there. After that all the members can read it, with your name.
 - The staff who manage the settings can see who hasn't accepted the rules yet.
 - The recap of your year is shown only to you. If you choose to share it, the app writes a summary in the chat.
 - The owner and the managers can look at the panel as a member with some roles would see it. It shows them nothing that they can't already open, and it doesn't show them another person's panel.
@@ -132,6 +141,7 @@ Notifications are delivered through Root.
 - The steps of the season path are forgotten when the season ends. Contests stay until the staff deletes them, and you can withdraw your entry while the contest is open. Pictures stay in Root's storage, also after that.
 - Searches for a common time are deleted 30 days after their last day. Forms and events, with their answers and who came, stay until the staff deletes them. You can withdraw your answers at any time.
 - A message saved to the library is also removed from there when it is deleted from the chat while the app is running. Minutes with the shared timer are deleted after 100 days. You can remove your skills at any time. The staff can delete a movement of the shared fund, and its amount and description stay in the log.
+- Predictions are deleted 100 days after they closed, once they have been settled. Hunts, gift exchanges, capsules and challenges stay until the staff, or who started a challenge, deletes them. You can leave an exchange before the draw. You can remove your words from a capsule at any time. If you leave a challenge you haven't finished, your days are deleted.
 - A reminder is deleted once it has been sent, unless it repeats. You can delete it at any time. A timed role is deleted from the list when it ends, and the confirmations of an announcement are deleted with it.
 - Everything else stays for as long as the community uses the app, also if you leave it. You can remove your birthday at any time. The staff can remove warnings, giveaways and announcements.
 - The developer keeps no copy of the data outside Root. Backups, and what remains on Root's servers after the app is removed, are managed by Root.
@@ -216,6 +226,11 @@ Ogni community sceglie quali funzioni attivare. I conteggi dell'attività e il r
 | Quanti minuti e quanti giri finisci ogni giorno con il timer comune | Per la classifica della settimana e i premi |
 | Le capacità che aggiungi per dire in che cosa puoi aiutare, con la tua nota | Perché chi ha bisogno di una mano possa trovarti |
 | I movimenti della cassa comune che scrive lo staff, con chi li ha scritti. Nessun dato di pagamento | Perché tutti vedano le spese della community |
+| Le tue risposte ai pronostici, con le monete che hai messo e preso | Per dividere le monete |
+| A che punto sei in ogni caccia al tesoro, e quando la finisci | Per mostrarti il prossimo indizio e la classifica |
+| Se partecipi a uno scambio di regali: il tuo desiderio, a chi fai il regalo, il messaggio con il regalo e il grazie | Per far funzionare lo scambio |
+| Quello che scrivi in una capsula del tempo | Per mostrarlo il giorno in cui si apre |
+| Le sfide a cui partecipi e i giorni che segni come fatti | Per mostrare i progressi e dare il premio |
 | Come preferisci leggere il pannello: grandezza del testo, carattere, spazi, contrasto, animazioni | Per mostrartelo allo stesso modo su ogni dispositivo |
 | Quando hai aperto il pannello l'ultima volta, e la visita precedente | Per mostrarti che cosa è successo mentre non c'eri |
 | Messaggi, reazioni, minuti in vocale e giochi finiti di ogni mese | Per il riassunto del tuo anno |
@@ -261,6 +276,10 @@ Se lo staff aggiunge radio o video di YouTube, il tuo dispositivo si collega a q
 - Le ore che segni per trovare un momento comune le vedono tutti i membri.
 - I messaggi salvati nella raccolta li leggono tutti i membri. Lo staff sceglie da quali canali possono arrivare e chi può salvarli. Se c'è un tuo messaggio, puoi toglierlo.
 - Le tue capacità, la cassa comune, chi è in una sessione con il timer comune e i cinque membri con più minuti nella settimana li vedono tutti i membri. Le tue scelte di lettura non le vede nessuno.
+- Quando guardate un video insieme, chi è su quella pagina vede che ci sei, quali video aggiungi e le tue reazioni. Tutto questo è solo in memoria e non viene salvato. Il video arriva da YouTube, come descritto sopra.
+- Nei pronostici il pannello mostra quante persone hanno scelto ogni risposta e quante monete, non chi. Chi ha finito una caccia al tesoro, e chi partecipa a una sfida con i giorni fatti, lo vedono tutti i membri.
+- In uno scambio di regali tutti vedono chi partecipa. Il tuo desiderio nell'app lo legge solo chi ti fa il regalo, e il regalo e il grazie solo voi due. Chi ha fatto il regalo a chi si mostra a chi può aprire la pagina quando lo scambio finisce, e prima a nessuno.
+- Finché una capsula del tempo non si apre, l'app mostra quello che hai scritto solo a te: lì non può leggerlo nemmeno lo staff. Dopo lo leggono tutti i membri, con il tuo nome.
 - Chi gestisce le impostazioni vede chi non ha ancora accettato le regole.
 - Il riassunto del tuo anno lo vedi solo tu. Se scegli di raccontarlo, l'app ne scrive una sintesi in chat.
 - L'owner e i manager possono guardare il pannello come lo vedrebbe un membro con certi ruoli. Non mostra loro nulla che non possano già aprire, e non è il pannello di un'altra persona.
@@ -287,6 +306,7 @@ Le notifiche passano da Root.
 - I passi del percorso si dimenticano quando finisce la stagione. I concorsi restano finché lo staff non li elimina, e puoi ritirarti finché il concorso è aperto. Le immagini restano nello spazio di Root, anche dopo.
 - Le ricerche di un momento comune si eliminano 30 giorni dopo il loro ultimo giorno. Moduli ed eventi, con le risposte e chi c'era, restano finché lo staff non li elimina. Puoi ritirare le tue risposte in ogni momento.
 - Un messaggio salvato nella raccolta sparisce anche da lì quando viene eliminato dalla chat mentre l'app è in funzione. I minuti con il timer comune si eliminano dopo 100 giorni. Puoi togliere le tue capacità in ogni momento. Lo staff può eliminare un movimento della cassa, e importo e descrizione restano nel registro.
+- I pronostici si eliminano 100 giorni dopo la chiusura, se sono stati decisi. Cacce al tesoro, scambi di regali, capsule e sfide restano finché non li elimina lo staff, o chi ha lanciato la sfida. Puoi lasciare uno scambio prima dell'estrazione. Puoi togliere le tue parole da una capsula in ogni momento. Se lasci una sfida che non hai finito, i tuoi giorni si eliminano.
 - Un promemoria viene eliminato dopo l'invio, a meno che non si ripeta. Puoi eliminarlo in qualsiasi momento. Un ruolo a tempo sparisce dall'elenco quando finisce, e le conferme di lettura vengono eliminate insieme all'annuncio.
 - Tutto il resto rimane finché la community usa l'app, anche se la lasci. Puoi togliere il compleanno in qualsiasi momento. Lo staff può togliere avvisi, giveaway e annunci.
 - Lo sviluppatore non conserva copie dei dati fuori da Root. I backup, e ciò che resta sui server di Root dopo la rimozione dell'app, sono gestiti da Root.
