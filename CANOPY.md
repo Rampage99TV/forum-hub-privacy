@@ -53,6 +53,12 @@ Each community chooses which features to turn on. Activity counts and the log ar
 | Your applications to help the community, with your answers, the staff's votes and comments about them, and the decision | So that the staff can choose who helps |
 | The thanks you give and receive, with the reason | To show them to the community |
 | For who is on the staff: weekly shifts, notes for the others, and until when you're on a break | To share the work out |
+| Your answers to the community's forms, and whether you have a place or are waiting for one | To handle sign-ups and questionnaires |
+| Which events you came to, and whether you were counted from the voice channel, from the panel or by the staff | To know who took part and give the prize |
+| The hours in which you say you can, when members look for a common time | To find when everyone is there |
+| Which version of the community's rules you accepted, and when | To know who has read them |
+| When you last opened the panel, and the visit before | To show you what happened while you were away |
+| Your messages, reactions, voice minutes and finished games of each month | For the recap of your year |
 | The kinds of notifications you turned off, your quiet hours and your time zone | To send you only what you want, when you want it |
 | Notifications that arrive during your quiet hours, until these end | To deliver them afterwards |
 | Whether you offered to welcome newcomers, and whether you want to be called back | To respect your choice |
@@ -90,6 +96,12 @@ If the staff adds radio stations or YouTube videos, your device connects to that
 - Until a contest ends, the app shows neither members nor staff who made each entry. After that everyone can see the authors. Who voted for what is never shown.
 - Your application can be read by you and by the staff who review applications. You see the decision and the note written for you, not the votes and comments of the staff.
 - Everyone can read the thanks, with who gave them and why. Shifts, notes and breaks can be seen by the staff, who can also see how many tickets, reports and moderation actions each of them handled in the last two weeks. If one person does most of them, whoever manages the settings gets a notice.
+- Your answers to a form can be read by you and by the staff who manage events. Everyone sees only how many places are taken.
+- Everyone sees how many people came to an event. Who came, and who said they would and didn't, can be seen by the staff who manage events.
+- The hours you mark to find a common time can be seen by all the members.
+- The staff who manage the settings can see who hasn't accepted the rules yet.
+- The recap of your year is shown only to you. If you choose to share it, the app writes a summary in the chat.
+- The owner and the managers can look at the panel as a member with some roles would see it. It shows them nothing that they can't already open, and it doesn't show them another person's panel.
 - Games for two can be seen only by the two who play. Linked accounts can be seen only by the staff.
 - Your tickets can be seen only by you and by the staff who handle tickets.
 - Root can access the data to run and protect its service.
@@ -102,7 +114,7 @@ Notifications are delivered through Root.
 - Entries in the log are deleted after 90 days. Copies already written in a log channel stay until someone deletes them.
 - Confessions are deleted from the app once they are posted or refused. The message in the channel stays until someone deletes it. Reports and appeals are deleted about 100 days after they were sent, once they have been answered.
 - Settings backups are made at most once a day and the last 10 automatic and 10 manual ones are kept. They hold the settings and permissions, not what members wrote.
-- Daily activity and the results of the daily games are deleted after 100 days. Only your best score in 2048 stays.
+- Daily activity and the results of the daily games are deleted after 100 days, and only the total of each month stays. Only your best score in 2048 stays.
 - What the Gardener did is deleted after 400 days.
 - A document keeps up to 30 earlier versions. They are deleted together with the document and its comments.
 - When the staff removes a sound it disappears from the app, but the file stays in Root's storage, because apps can't delete files there.
@@ -111,6 +123,7 @@ Notifications are delivered through Root.
 - Swap offers are deleted after three days, and strikes against a boss after 30.
 - Applications are deleted a year after they were closed, and thanks after 400 days. You can delete a thanks you gave or received. Staff notes are deleted 30 days after they are marked as done.
 - The steps of the season path are forgotten when the season ends. Contests stay until the staff deletes them, and you can withdraw your entry while the contest is open. Pictures stay in Root's storage, also after that.
+- Searches for a common time are deleted 30 days after their last day. Forms and events, with their answers and who came, stay until the staff deletes them. You can withdraw your answers at any time.
 - A reminder is deleted once it has been sent, unless it repeats. You can delete it at any time. A timed role is deleted from the list when it ends, and the confirmations of an announcement are deleted with it.
 - Everything else stays for as long as the community uses the app, also if you leave it. You can remove your birthday at any time. The staff can remove warnings, giveaways and announcements.
 - The developer keeps no copy of the data outside Root. Backups, and what remains on Root's servers after the app is removed, are managed by Root.
@@ -187,6 +200,12 @@ Ogni community sceglie quali funzioni attivare. I conteggi dell'attività e il r
 | Le tue candidature per dare una mano, con le risposte, i voti e i commenti dello staff e la decisione | Perché lo staff possa scegliere chi aiuta |
 | I grazie che dai e che ricevi, con il motivo | Per mostrarli alla community |
 | Per chi è nello staff: turni della settimana, note per gli altri e fino a quando sei in pausa | Per dividersi il lavoro |
+| Le tue risposte ai moduli della community, e se hai un posto o sei in attesa | Per gestire iscrizioni e questionari |
+| A quali eventi c'eri, e se risulta dal canale vocale, dal pannello o dallo staff | Per sapere chi ha partecipato e dare il premio |
+| Le ore in cui dici di potere, quando i membri cercano un momento comune | Per trovare quando ci siete tutti |
+| Quale versione delle regole della community hai accettato, e quando | Per sapere chi le ha lette |
+| Quando hai aperto il pannello l'ultima volta, e la visita precedente | Per mostrarti che cosa è successo mentre non c'eri |
+| Messaggi, reazioni, minuti in vocale e giochi finiti di ogni mese | Per il riassunto del tuo anno |
 | I tipi di notifica che hai spento, le tue ore di silenzio e il tuo fuso orario | Per mandarti solo quello che vuoi, quando vuoi |
 | Le notifiche che arrivano nelle ore di silenzio, finché non finiscono | Per consegnartele dopo |
 | Se ti sei offerto di accogliere chi arriva, e se vuoi essere richiamato | Per rispettare la tua scelta |
@@ -224,6 +243,12 @@ Se lo staff aggiunge radio o video di YouTube, il tuo dispositivo si collega a q
 - Finché un concorso non finisce, l'app non mostra di chi è ogni opera, né ai membri né allo staff. Dopo, gli autori li vedono tutti. Chi ha votato che cosa non si vede mai.
 - La tua candidatura la leggono solo tu e lo staff che valuta le candidature. Tu vedi la decisione e la nota scritta per te, non i voti e i commenti dello staff.
 - I grazie li leggono tutti, con chi li ha dati e perché. Turni, note e pause li vede lo staff, che vede anche di quanti ticket, segnalazioni e azioni di moderazione si è occupato ognuno nelle ultime due settimane. Se una persona ne fa la maggior parte, chi gestisce le impostazioni riceve un avviso.
+- Le risposte a un modulo le leggi solo tu e lo staff che gestisce gli eventi. Tutti vedono soltanto quanti posti sono presi.
+- Quante persone c'erano a un evento lo vedono tutti. Chi c'era, e chi aveva detto di venire e non c'era, lo vede lo staff che gestisce gli eventi.
+- Le ore che segni per trovare un momento comune le vedono tutti i membri.
+- Chi gestisce le impostazioni vede chi non ha ancora accettato le regole.
+- Il riassunto del tuo anno lo vedi solo tu. Se scegli di raccontarlo, l'app ne scrive una sintesi in chat.
+- L'owner e i manager possono guardare il pannello come lo vedrebbe un membro con certi ruoli. Non mostra loro nulla che non possano già aprire, e non è il pannello di un'altra persona.
 - Le sfide a due le vedono solo i due che giocano. Gli account collegati li vede solo lo staff.
 - I tuoi ticket li vedi solo tu e lo staff che gestisce i ticket.
 - Root può accedere ai dati per far funzionare e proteggere il suo servizio.
@@ -236,7 +261,7 @@ Le notifiche passano da Root.
 - Le voci del registro vengono eliminate dopo 90 giorni. Le copie già scritte in un canale del registro restano finché qualcuno non le elimina.
 - Le confessioni vengono eliminate dall'app quando sono pubblicate o rifiutate. Il messaggio nel canale resta finché qualcuno non lo elimina. Segnalazioni e ricorsi vengono eliminati circa 100 giorni dopo l'invio, se hanno avuto risposta.
 - I backup delle impostazioni sono al massimo uno al giorno e restano gli ultimi 10 automatici e 10 manuali. Contengono impostazioni e permessi, non ciò che i membri hanno scritto.
-- L'attività di ogni giorno e i risultati dei giochi del giorno vengono eliminati dopo 100 giorni. Resta solo il tuo record a 2048.
+- L'attività di ogni giorno e i risultati dei giochi del giorno vengono eliminati dopo 100 giorni, e resta solo il totale di ogni mese. Resta anche il tuo record a 2048.
 - Ciò che ha fatto il Giardiniere viene eliminato dopo 400 giorni.
 - Di un documento restano al massimo 30 versioni precedenti. Vengono eliminate insieme al documento e ai suoi commenti.
 - Quando lo staff toglie un suono, sparisce dall'app, ma il file resta nello spazio di Root, perché le app non possono eliminare i file da lì.
@@ -245,6 +270,7 @@ Le notifiche passano da Root.
 - Le proposte di scambio vengono eliminate dopo tre giorni, e i colpi a un boss dopo 30.
 - Le candidature vengono eliminate un anno dopo la chiusura, i grazie dopo 400 giorni. Puoi eliminare un grazie che hai dato o ricevuto. Le note dello staff si eliminano 30 giorni dopo essere state segnate come fatte.
 - I passi del percorso si dimenticano quando finisce la stagione. I concorsi restano finché lo staff non li elimina, e puoi ritirarti finché il concorso è aperto. Le immagini restano nello spazio di Root, anche dopo.
+- Le ricerche di un momento comune si eliminano 30 giorni dopo il loro ultimo giorno. Moduli ed eventi, con le risposte e chi c'era, restano finché lo staff non li elimina. Puoi ritirare le tue risposte in ogni momento.
 - Un promemoria viene eliminato dopo l'invio, a meno che non si ripeta. Puoi eliminarlo in qualsiasi momento. Un ruolo a tempo sparisce dall'elenco quando finisce, e le conferme di lettura vengono eliminate insieme all'annuncio.
 - Tutto il resto rimane finché la community usa l'app, anche se la lasci. Puoi togliere il compleanno in qualsiasi momento. Lo staff può togliere avvisi, giveaway e annunci.
 - Lo sviluppatore non conserva copie dei dati fuori da Root. I backup, e ciò che resta sui server di Root dopo la rimozione dell'app, sono gestiti da Root.
